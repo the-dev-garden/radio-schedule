@@ -110,6 +110,19 @@ nav.tabs .ico{display:block;font-size:1.2rem;line-height:1.1}
 .res .slot time{width:4.4rem}
 .empty{color:var(--muted);text-align:center;padding:36px 12px}
 
+/* my djs */
+.badge{display:inline-block;min-width:18px;height:18px;border-radius:9px;background:var(--accent);color:#fff;font-size:.7rem;font-weight:700;line-height:18px;text-align:center;margin-left:6px;padding:0 5px;vertical-align:middle}
+.badge[hidden]{display:none}
+.mysum{margin:0 0 14px;color:var(--muted)}
+.mysum b{color:var(--ink)}
+.card h2 .star{margin-left:auto;font-size:1.35rem}
+.live-row{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.live-row .now-show{font-size:1.05rem}
+.dj .slot time{width:6.2rem}
+.dj .sub{font-size:.8rem;text-transform:uppercase;letter-spacing:.7px;color:var(--muted);margin:12px 0 2px}
+.muted-card{opacity:.75}
+.tag.fav{border-color:var(--accent2);color:var(--accent2)}
+.empty .chip{margin-top:12px}
 /* player */
 .play{flex:none;width:34px;height:34px;border-radius:50%;border:1px solid var(--accent);background:none;color:var(--accent);font-size:.8rem;line-height:1;margin-left:2px;display:inline-flex;align-items:center;justify-content:center;padding:0 0 0 2px}
 .play[aria-pressed="true"]{background:var(--accent);color:#fff;padding:0}
@@ -139,6 +152,7 @@ footer{max-width:1400px;margin:8px auto 0;padding:0 16px 24px;color:var(--muted)
 <nav class="tabs" role="tablist" aria-label="Views">
   <button role="tab" id="tab-now"  aria-selected="true"  data-view="now"><span class="ico">&#9654;</span>On now</button>
   <button role="tab" id="tab-day"  aria-selected="false" data-view="day"><span class="ico">&#128197;</span>Day</button>
+  <button role="tab" id="tab-my"   aria-selected="false" data-view="my"><span class="ico">&#9733;</span>My DJs<span class="badge" id="myBadge" hidden></span></button>
   <button role="tab" id="tab-find" aria-selected="false" data-view="find"><span class="ico">&#128269;</span>Find</button>
 </nav>
 </div>
@@ -154,6 +168,10 @@ footer{max-width:1400px;margin:8px auto 0;padding:0 16px 24px;color:var(--muted)
       <button class="chip small" id="hideAuto" aria-pressed="true">Hide Auto DJ</button>
     </div>
     <div class="cols" id="dayCols"></div>
+  </section>
+
+  <section class="view" id="view-my" role="tabpanel" aria-labelledby="tab-my">
+    <div id="myDjs"></div>
   </section>
 
   <section class="view" id="view-find" role="tabpanel" aria-labelledby="tab-find">
