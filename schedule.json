@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T12:04:50Z",
+ "generated": "2026-11-29T04:13:14Z",
  "source": "scraper",
  "stations": [
   {
@@ -3423,14 +3423,6 @@
    "shows": [
     {
      "dow": 0,
-     "start": "01:00",
-     "end": "04:00",
-     "show": "Saturday Night Romance",
-     "dj": "",
-     "auto": false
-    },
-    {
-     "dow": 0,
      "start": "04:00",
      "end": "05:00",
      "show": "Lou's Blues & Beyond",
@@ -3866,6 +3858,30 @@
      "start": "22:00",
      "end": "01:00",
      "show": "Ken Mitchell's Treasure Chest",
+     "dj": "",
+     "auto": false
+    },
+    {
+     "dow": 6,
+     "start": "01:00",
+     "end": "03:00",
+     "show": "Glen Fisher's Doo Wop Revival",
+     "dj": "",
+     "auto": false
+    },
+    {
+     "dow": 6,
+     "start": "03:00",
+     "end": "06:00",
+     "show": "Evening Wind Down",
+     "dj": "",
+     "auto": false
+    },
+    {
+     "dow": 6,
+     "start": "06:00",
+     "end": "10:00",
+     "show": "DJ Jerry B (Backseat Memories)",
      "dj": "",
      "auto": false
     },
