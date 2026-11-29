@@ -21,6 +21,7 @@
     hideAuto: store.get("hideAuto", true),
     favOnly: false,
     favs: new Set(store.get("favs", [])),
+    favNames: store.get("favNames", {}),
     q: "",
     playing: null,
     pstatus: "",
@@ -38,12 +39,18 @@
 
   // ---------- data ----------
   let occ = [];
+  const djNames = new Map();
+  const fk = (s) => C.norm(s).replace(/^dj\s+/, "");          // "DJ Leon" and "Leon" are one person
   function rebuild() {
     const now = Date.now();
     occ = C.buildOccurrences(state.data, now - DAY_MS, now + 9 * DAY_MS);
+    djNames.clear();
+    for (const o of occ) if (o.dj && !o.auto && !djNames.has(fk(o.dj))) djNames.set(fk(o.dj), o.dj);
   }
   const visible = (o) => state.stations.size === 0 || state.stations.has(o.station);
-  const isFav = (dj) => state.favs.has(C.norm(dj));
+  const favKeys = () => new Set([...state.favs].map(fk));
+  const isFav = (dj) => favKeys().has(fk(dj));
+  const favName = (k) => state.favNames[k] || djNames.get(k) || k;
 
   // ---------- header chips ----------
   function renderChips() {
@@ -76,7 +83,7 @@
         const main = cur[0];
         const pct = Math.max(0, Math.min(100, ((now - main.start) / (main.end - main.start)) * 100));
         html += `<div class="${main.auto ? "auto" : ""}"><div class="now-show">${esc(main.show)}</div>
-          <div class="now-dj">${esc(main.dj)}${main.auto ? '<span class="tag">auto</span>' : ""}</div>
+          <div class="now-dj">${esc(main.dj)}${main.auto ? '<span class="tag">auto</span>' : (isFav(main.dj) ? '<span class="tag fav">&#9733; your DJ</span>' : "")}</div>
           <div class="meta">${range(main)} &middot; ends in ${untilText(main.end - now)}</div>
           <div class="bar" aria-hidden="true"><i style="width:${pct.toFixed(0)}%"></i></div></div>`;
         for (const o of cur.slice(1)) {
@@ -85,7 +92,7 @@
       }
       if (next.length) {
         html += `<div class="next">` + next.map((o) =>
-          `<div class="${o.auto ? "auto" : ""}"><time>${t(o.start)}</time><span><b>${esc(o.show)}</b><br><span class="meta">${esc(o.dj)}${startsDay(o.start)}</span></span></div>`).join("") + `</div>`;
+          `<div class="${o.auto ? "auto" : ""}"><time>${t(o.start)}</time><span><b>${esc(o.show)}</b><br><span class="meta">${!o.auto && isFav(o.dj) ? "&#9733; " : ""}${esc(o.dj)}${startsDay(o.start)}</span></span></div>`).join("") + `</div>`;
       }
       if (st.note) html += `<div class="note">${esc(st.note)}</div>`;
       html += `</article>`;
@@ -170,6 +177,65 @@
     box.innerHTML = html;
   }
 
+  // ---------- My DJs ----------
+  function dayLabel(ms) {
+    const k = dayKey(ms), today = dayKey(Date.now());
+    if (k === today) return "Today";
+    if (k === dayKey(Date.now() + DAY_MS)) return "Tomorrow";
+    return fWk.format(ms) + " " + fDn.format(ms);
+  }
+  function favStatus(now) {
+    const out = [];
+    for (const key of favKeys()) {
+      const list = occ.filter((o) => !o.auto && o.dj && fk(o.dj) === key && o.end > now && visible(o)).sort((a, b) => a.start - b.start);
+      const lives = list.filter((o) => o.start <= now);
+      const upcoming = list.filter((o) => o.start > now);
+      out.push({ key, name: favName(key), lives, upcoming });
+    }
+    out.sort((a, b) => (b.lives.length > 0) - (a.lives.length > 0)
+      || ((a.upcoming[0] ? a.upcoming[0].start : Infinity) - (b.upcoming[0] ? b.upcoming[0].start : Infinity)) || 0
+      || a.name.localeCompare(b.name));
+    return out;
+  }
+  function renderMy() {
+    const box = $("myDjs");
+    const now = Date.now();
+    const list = favStatus(now);
+    if (!list.length) {
+      box.innerHTML = `<div class="empty"><b>No DJs followed yet.</b><br>Tap &#9734; beside a DJ&#8217;s name in the Day or Find views to follow them.<br>This page then shows who&#8217;s on air now and when each is next on.<br><button class="chip" data-goto="find">Find a DJ</button></div>`;
+      return;
+    }
+    const onAir = list.filter((x) => x.lives.length).length;
+    let html = `<p class="mysum">Following <b>${list.length}</b> DJ${list.length === 1 ? "" : "s"} &middot; <b>${onAir}</b> on air now</p><div class="grid">`;
+    for (const d of list) {
+      const idle = !d.lives.length && !d.upcoming.length;
+      html += `<article class="card dj${idle ? " muted-card" : ""}"><h2>${d.lives.length ? '<span class="live" title="On air"></span>' : ""}${esc(d.name)}` +
+        `<button class="star" data-dj="${esc(d.name)}" aria-pressed="true" aria-label="Unfollow ${esc(d.name)}" title="Unfollow">&#9733;</button></h2>`;
+      for (const o of d.lives) {
+        const st = stationById(o.station);
+        const pct = Math.max(0, Math.min(100, ((now - o.start) / (o.end - o.start)) * 100));
+        html += `<div class="live-row"><div><div class="now-show">${esc(o.show)}</div>` +
+          `<div class="meta">${esc(o.stationName)} &middot; ${range(o)} &middot; ends in ${untilText(o.end - now)}</div></div>${st ? playBtn(st) : ""}</div>` +
+          `<div class="bar" aria-hidden="true"><i style="width:${pct.toFixed(0)}%"></i></div>`;
+      }
+      if (d.upcoming.length) {
+        html += `<div class="sub">${d.lives.length ? "Then" : "Next on"}</div>` + d.upcoming.slice(0, 4).map((o) =>
+          `<div class="slot"><time>${esc(dayLabel(o.start))}<br>${range(o)}</time><div class="who"><div class="t">${esc(o.show)}</div><div class="d meta">${esc(o.stationName)}</div></div></div>`).join("");
+      } else if (!d.lives.length) {
+        html += `<div class="meta">Not scheduled in the next 9 days${state.stations.size ? " on the selected stations" : ""}.</div>`;
+      }
+      html += `</article>`;
+    }
+    box.innerHTML = html + `</div>`;
+  }
+  function updateBadge() {
+    const n = favStatus(Date.now()).filter((x) => x.lives.length).length;
+    const b = $("myBadge"), tab = $("tab-my");
+    if (!b) return;
+    b.textContent = n; b.hidden = !n;
+    tab.setAttribute("aria-label", n ? "My DJs, " + n + " on air now" : "My DJs");
+  }
+
   // ---------- footer ----------
   function renderFoot() {
     const gen = state.data.generated ? new Date(state.data.generated) : null;
@@ -252,7 +318,9 @@
     $("clock").textContent = fDay.format(Date.now()) + " · " + t(Date.now()) + " UK";
     if (state.view === "now") renderNow();
     else if (state.view === "day") renderDay();
+    else if (state.view === "my") renderMy();
     else renderFind();
+    updateBadge();
     renderPlayer();
   }
   function setView(v) {
@@ -269,6 +337,8 @@
     if (e.target.closest("#stopBtn")) return stopPlay();
     const tab = e.target.closest("nav.tabs button");
     if (tab) return setView(tab.dataset.view);
+    const go = e.target.closest("[data-goto]");
+    if (go) return setView(go.dataset.goto);
 
     const chip = e.target.closest("#stationChips .chip");
     if (chip) {
@@ -284,8 +354,10 @@
 
     const star = e.target.closest(".star");
     if (star) {
-      const k = C.norm(star.dataset.dj);
-      if (state.favs.has(k)) state.favs.delete(k); else state.favs.add(k);
+      const k = fk(star.dataset.dj);
+      const stored = [...state.favs].filter((f) => fk(f) === k);
+      if (stored.length) { stored.forEach((f) => state.favs.delete(f)); }
+      else { state.favs.add(k); state.favNames[k] = star.dataset.dj; store.set("favNames", state.favNames); }
       store.set("favs", [...state.favs]);
       return render();
     }
