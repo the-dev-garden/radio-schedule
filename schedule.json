@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T04:13:14Z",
+ "generated": "2026-11-30T04:34:48Z",
  "source": "scraper",
  "stations": [
   {
@@ -1170,14 +1170,6 @@
    "shows": [
     {
      "dow": 0,
-     "start": "00:00",
-     "end": "01:00",
-     "show": "Auto Player",
-     "dj": "Auto DJ",
-     "auto": true
-    },
-    {
-     "dow": 0,
      "start": "01:00",
      "end": "02:00",
      "show": "Col Paco Chaos",
@@ -1322,27 +1314,11 @@
     },
     {
      "dow": 1,
-     "start": "04:00",
-     "end": "06:00",
-     "show": "Auto Player",
-     "dj": "Auto DJ",
-     "auto": true
-    },
-    {
-     "dow": 1,
      "start": "06:00",
      "end": "08:00",
      "show": "Drag Strip with Strop",
      "dj": "DJ Strop (London)",
      "auto": false
-    },
-    {
-     "dow": 1,
-     "start": "08:00",
-     "end": "10:00",
-     "show": "Auto Player",
-     "dj": "Auto DJ",
-     "auto": true
     },
     {
      "dow": 1,
@@ -1460,8 +1436,8 @@
      "dow": 2,
      "start": "03:00",
      "end": "04:00",
-     "show": "Tanja Trouble",
-     "dj": "Tanja Trouble",
+     "show": "Fluff On The Needle - Jivin' Jim Dandy",
+     "dj": "Fluff On The Needle - Jivin' Jim Dandy",
      "auto": false
     },
     {
@@ -1527,14 +1503,6 @@
      "show": "Andy Roadoiler",
      "dj": "Andy Roadoiler",
      "auto": false
-    },
-    {
-     "dow": 2,
-     "start": "16:00",
-     "end": "17:00",
-     "show": "Auto Player",
-     "dj": "Auto DJ",
-     "auto": true
     },
     {
      "dow": 2,
@@ -1610,18 +1578,10 @@
     },
     {
      "dow": 3,
-     "start": "10:00",
-     "end": "11:00",
-     "show": "Rhythm 'n' Blues Revue with Strop",
-     "dj": "Rhythm 'n' Blues Revue with Strop",
-     "auto": false
-    },
-    {
-     "dow": 3,
      "start": "11:00",
      "end": "12:00",
-     "show": "Fluff On The Needle - Jivin' Jim Dandy",
-     "dj": "Fluff On The Needle - Jivin' Jim Dandy",
+     "show": "Carries Crazy Party",
+     "dj": "Carries Crazy Party",
      "auto": false
     },
     {
@@ -1706,27 +1666,11 @@
     },
     {
      "dow": 4,
-     "start": "01:00",
-     "end": "02:00",
-     "show": "Rockin Daddy-O",
-     "dj": "Rockin Daddy-O",
-     "auto": false
-    },
-    {
-     "dow": 4,
      "start": "03:00",
      "end": "04:00",
      "show": "Rob Daniels",
      "dj": "Rob Daniels",
      "auto": false
-    },
-    {
-     "dow": 4,
-     "start": "06:00",
-     "end": "07:00",
-     "show": "Auto Player",
-     "dj": "Auto DJ",
-     "auto": true
     },
     {
      "dow": 4,
@@ -1796,8 +1740,8 @@
      "dow": 4,
      "start": "19:00",
      "end": "20:00",
-     "show": "Carries Crazy Party",
-     "dj": "Carries Crazy Party",
+     "show": "Jezebel",
+     "dj": "Jezebel",
      "auto": false
     },
     {
@@ -1866,27 +1810,11 @@
     },
     {
      "dow": 5,
-     "start": "05:00",
-     "end": "07:00",
-     "show": "Auto Player",
-     "dj": "Auto DJ",
-     "auto": true
-    },
-    {
-     "dow": 5,
      "start": "07:00",
      "end": "08:00",
      "show": "DJ Dr Nate",
      "dj": "DJ Dr Nate",
      "auto": false
-    },
-    {
-     "dow": 5,
-     "start": "08:00",
-     "end": "09:00",
-     "show": "Auto Player",
-     "dj": "Auto DJ",
-     "auto": true
     },
     {
      "dow": 5,
@@ -1922,14 +1850,6 @@
     },
     {
      "dow": 5,
-     "start": "13:00",
-     "end": "15:00",
-     "show": "Auto Player",
-     "dj": "Auto DJ",
-     "auto": true
-    },
-    {
-     "dow": 5,
      "start": "15:00",
      "end": "16:00",
      "show": "Rock That Boogie with Ken Abruzzi",
@@ -1948,8 +1868,8 @@
      "dow": 5,
      "start": "17:00",
      "end": "18:00",
-     "show": "Jezebel",
-     "dj": "Jezebel",
+     "show": "Tanja Trouble",
+     "dj": "Tanja Trouble",
      "auto": false
     },
     {
@@ -1991,14 +1911,6 @@
      "show": "Andy Roadoiler",
      "dj": "Andy Roadoiler",
      "auto": false
-    },
-    {
-     "dow": 6,
-     "start": "04:00",
-     "end": "05:00",
-     "show": "Auto Player",
-     "dj": "Auto DJ",
-     "auto": true
     },
     {
      "dow": 6,
@@ -3423,6 +3335,14 @@
    "shows": [
     {
      "dow": 0,
+     "start": "01:00",
+     "end": "04:00",
+     "show": "Saturday Night Romance",
+     "dj": "",
+     "auto": false
+    },
+    {
+     "dow": 0,
      "start": "04:00",
      "end": "05:00",
      "show": "Lou's Blues & Beyond",
@@ -3491,22 +3411,6 @@
      "end": "01:00",
      "show": "Vocal Point - a capella",
      "dj": "DJ Lou",
-     "auto": false
-    },
-    {
-     "dow": 1,
-     "start": "01:00",
-     "end": "02:00",
-     "show": "Ned's Sunday Evening Classics",
-     "dj": "",
-     "auto": false
-    },
-    {
-     "dow": 1,
-     "start": "02:00",
-     "end": "04:00",
-     "show": "King Arthur",
-     "dj": "",
      "auto": false
     },
     {
