@@ -598,9 +598,9 @@ STATIONS = {
                          streams=["https://fast.citrus3.com:8556/stream"],
                          fetch=lambda u: "", parse=manual_parser("zombiedog")),
     "rrb":          dict(name="Rockin' Rhythm & Blues", tz="America/New_York", url="https://rockinrhythmandbluesradio.com/schedule-usa-eastern/",
-                         # tried in order: our https relay (Cloudflare Worker), then the station's own address.
-                         # If the station provides an https address, put it first and the Worker second.
-                         streams=["https://rrb-stream.air2810.workers.dev", "http://s6.voscast.com:11632/live"],
+                         # tried in order: the station's own https address (from Voscast), then our Cloudflare Worker as a
+                         # backup, then the old plain-http address. Delete the Worker entry to stop using Cloudflare.
+                         streams=["https://s6.voscast.com:11633/live", "https://rrb-stream.air2810.workers.dev", "http://s6.voscast.com:11632/live"],
                          fetch=lambda u: render(u, "a[href*='/show/']"), parse=parse_rrb),
 }
 
