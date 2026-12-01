@@ -110,6 +110,12 @@ nav.tabs .ico{display:block;font-size:1.2rem;line-height:1.1}
 .res .slot time{width:4.4rem}
 .empty{color:var(--muted);text-align:center;padding:36px 12px}
 
+/* station time + stale warnings */
+.stn{color:var(--muted);font-size:.85em}
+time small.stn{display:block;font-size:.74rem;line-height:1.25;margin-top:1px}
+.stale{background:color-mix(in srgb,var(--accent2) 16%,transparent);border:1px solid var(--accent2);border-radius:12px;padding:8px 12px;margin:0 0 14px;font-size:.9rem}
+.stale[hidden]{display:none}
+.note.warn{border-left:3px solid var(--accent2);background:color-mix(in srgb,var(--accent2) 14%,transparent);color:var(--ink)}
 /* my djs */
 .badge{display:inline-block;min-width:18px;height:18px;border-radius:9px;background:var(--accent);color:#fff;font-size:.7rem;font-weight:700;line-height:18px;text-align:center;margin-left:6px;padding:0 5px;vertical-align:middle}
 .badge[hidden]{display:none}
@@ -144,6 +150,7 @@ footer{max-width:1400px;margin:8px auto 0;padding:0 16px 24px;color:var(--muted)
   <div class="top">
     <h1>Rock <span>'n'</span> Roll Radio Guide</h1>
     <div class="clock" id="clock" aria-live="off"></div>
+    <button class="chip small" id="stnToggle" aria-pressed="false" title="Also show each station's own local time">Station time</button>
   </div>
   <div class="chips" id="stationChips" role="group" aria-label="Stations"></div>
 </header>
@@ -158,6 +165,7 @@ footer{max-width:1400px;margin:8px auto 0;padding:0 16px 24px;color:var(--muted)
 </div>
 
 <main>
+  <div class="stale" id="staleBar" role="status" hidden></div>
   <section class="view active" id="view-now" role="tabpanel" aria-labelledby="tab-now">
     <div class="grid" id="nowGrid"></div>
   </section>
