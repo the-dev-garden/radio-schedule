@@ -640,6 +640,8 @@ def main(only):
                  "site": cfg.get("site", cfg["url"]), "streams": cfg.get("streams", []),
                  "shows": prev.get("shows", [])}
         if prev.get("note"): entry["note"] = prev["note"]
+        if prev.get("updated"): entry["updated"] = prev["updated"]      # when this station last refreshed successfully
+        if prev.get("error"): entry["error"] = prev["error"]            # set when the latest refresh failed
         if only and sid not in only:
             result.append(entry); continue
         try:
@@ -667,10 +669,13 @@ def main(only):
                 s["auto"] = bool(re.match(r"auto\s*dj", s["dj"], re.I))
             shows.sort(key=lambda s: (s["dow"], s["start"], s["end"]))
             entry["shows"] = shows
+            entry["updated"] = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+            entry.pop("error", None)
             entry.pop("note", None)
             print("ok   %-13s %d shows" % (sid, len(shows)))
         except Exception as e:
             problems.append("%s: %s" % (sid, e))
+            entry["error"] = (str(e).splitlines() or ["refresh failed"])[0][:160]
             print("FAIL %-13s %s (kept previous data)" % (sid, e), file=sys.stderr)
         result.append(entry)
     out = {"generated": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
