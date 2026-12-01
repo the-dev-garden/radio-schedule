@@ -1,13 +1,4 @@
 Events read from Tockify (UTC), first 7 days:
-Mon 23 Nov 04:00 -> 06:00  Squire's Night Train Memories - sounds of the cities
-Mon 23 Nov 06:00 -> 11:00  DJ Jerry B (Backseat Memories)
-Mon 23 Nov 11:00 -> 13:00  Morning Wakeup
-Mon 23 Nov 13:00 -> 15:00  Morning Wakeup
-Mon 23 Nov 15:00 -> 17:00  King Arthur (Crown Sounds)
-Mon 23 Nov 17:00 -> 19:00  Lunch Date with Joni-O
-Mon 23 Nov 19:00 -> 22:00  Afternoon dance party
-Mon 23 Nov 22:00 -> 01:00  Under the Streetlight (rebroadcast)
-Tue 24 Nov 01:00 -> 03:00  Darrin's Jukebox Memories
 Tue 24 Nov 03:00 -> 06:00  Evening Wind Down
 Tue 24 Nov 06:00 -> 11:00  DJ Jerry B (Backseat Memories)
 Tue 24 Nov 11:00 -> 13:00  Morning wakeup
@@ -59,3 +50,12 @@ Sun 29 Nov 10:00 -> 12:00  Morning Wakeup
 Sun 29 Nov 12:00 -> 14:00  DJ Mike Miller (Harmony Street)
 Sun 29 Nov 14:00 -> 16:00  Mama Lee (Jump & Jive)
 Sun 29 Nov 16:00 -> 18:00  Pete R's Brooklyn Sock Hop
+Sun 29 Nov 18:00 -> 21:00  Arlene's Rockin' Kitchen (replay)
+Sun 29 Nov 21:00 -> 23:00  CDR Greg's Golden Age of RnR
+Sun 29 Nov 23:00 -> 01:00  Vocal Point - a capella with DJ Lou
+Mon 30 Nov 01:00 -> 02:00  Ned's Sunday Evening Classics
+Mon 30 Nov 02:00 -> 04:00  King Arthur
+Mon 30 Nov 04:00 -> 06:00  Squire's Night Train Memories - sounds of the cities
+Mon 30 Nov 06:00 -> 11:00  DJ Jerry B (Backseat Memories)
+Mon 30 Nov 11:00 -> 13:00  Morning Wakeup
+Mon 30 Nov 13:00 -> 15:00  Morning Wakeup
