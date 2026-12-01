@@ -21,6 +21,7 @@
     hideAuto: store.get("hideAuto", true),
     favOnly: false,
     favs: new Set(store.get("favs", [])),
+    stnTime: store.get("stnTime", false),
     favNames: store.get("favNames", {}),
     q: "",
     playing: null,
@@ -35,6 +36,23 @@
   const fLong = new Intl.DateTimeFormat("en-GB", { timeZone: UK, weekday: "long", day: "numeric", month: "long" });
   const t = (ms) => fTime.format(ms);
   const range = (o) => t(o.start) + "–" + t(o.end);
+  // The station's own local time, shown beside UK time when the toggle is on and the zone is known and different.
+  const stnFmt = {}, stnAbbr = {};
+  function stnZone(o) {
+    const st = stationById(o.station);
+    return st && st.tz && st.tz !== "UTC" && st.tz !== UK ? st.tz : null;
+  }
+  function stnParts(o, startOnly) {
+    if (!state.stnTime) return "";
+    const tz = stnZone(o);
+    if (!tz || C.tzOffsetMs(o.start, tz) === C.tzOffsetMs(o.start, UK)) return "";
+    const f = stnFmt[tz] || (stnFmt[tz] = new Intl.DateTimeFormat("en-GB", { timeZone: tz, hour: "2-digit", minute: "2-digit", hourCycle: "h23" }));
+    const a = stnAbbr[tz] || (stnAbbr[tz] = new Intl.DateTimeFormat("en-US", { timeZone: tz, timeZoneName: "short" }));
+    const ab = (a.formatToParts(o.start).find((p) => p.type === "timeZoneName") || {}).value || "";
+    return (startOnly ? f.format(o.start) : f.format(o.start) + "–" + f.format(o.end)) + " " + ab;
+  }
+  const stnSpan = (o) => { const x = stnParts(o); return x ? ` <span class="stn">(${esc(x)})</span>` : ""; };
+  const stnSmall = (o, startOnly) => { const x = stnParts(o, startOnly); return x ? `<small class="stn">${esc(x)}</small>` : ""; };
   const dayKey = (ms) => { const d = C.localDate(ms, UK); return d.y * 10000 + d.m * 100 + d.d; };
 
   // ---------- data ----------
@@ -84,7 +102,7 @@
         const pct = Math.max(0, Math.min(100, ((now - main.start) / (main.end - main.start)) * 100));
         html += `<div class="${main.auto ? "auto" : ""}"><div class="now-show">${esc(main.show)}</div>
           <div class="now-dj">${esc(main.dj)}${main.auto ? '<span class="tag">auto</span>' : (isFav(main.dj) ? '<span class="tag fav">&#9733; your DJ</span>' : "")}</div>
-          <div class="meta">${range(main)} &middot; ends in ${untilText(main.end - now)}</div>
+          <div class="meta">${range(main)}${stnSpan(main)} &middot; ends in ${untilText(main.end - now)}</div>
           <div class="bar" aria-hidden="true"><i style="width:${pct.toFixed(0)}%"></i></div></div>`;
         for (const o of cur.slice(1)) {
           html += `<div class="meta">Also listed: <b>${esc(o.show)}</b> &middot; ${esc(o.dj)} (${range(o)})</div>`;
@@ -92,8 +110,9 @@
       }
       if (next.length) {
         html += `<div class="next">` + next.map((o) =>
-          `<div class="${o.auto ? "auto" : ""}"><time>${t(o.start)}</time><span><b>${esc(o.show)}</b><br><span class="meta">${!o.auto && isFav(o.dj) ? "&#9733; " : ""}${esc(o.dj)}${startsDay(o.start)}</span></span></div>`).join("") + `</div>`;
+          `<div class="${o.auto ? "auto" : ""}"><time>${t(o.start)}${stnSmall(o, true)}</time><span><b>${esc(o.show)}</b><br><span class="meta">${!o.auto && isFav(o.dj) ? "&#9733; " : ""}${esc(o.dj)}${startsDay(o.start)}</span></span></div>`).join("") + `</div>`;
       }
+      html += staleNote(st);
       if (st.note) html += `<div class="note">${esc(st.note)}</div>`;
       html += `</article>`;
     }
@@ -128,7 +147,7 @@
     if (o.auto) cls.push("auto");
     const star = (o.auto || !o.dj) ? "" :
       `<button class="star" data-dj="${esc(o.dj)}" aria-pressed="${isFav(o.dj)}" aria-label="Follow ${esc(o.dj)}" title="Follow this DJ">${isFav(o.dj) ? "&#9733;" : "&#9734;"}</button>`;
-    return `<div class="${cls.join(" ")}"><time>${range(o)}</time><div class="who"><div class="t">${esc(o.show)}</div><div class="d">${esc(o.dj)}${opts && opts.station ? (o.dj ? ' <span class="meta">&middot; ' : '<span class="meta">') + esc(o.stationName) + "</span>" : ""}</div></div>${star}</div>`;
+    return `<div class="${cls.join(" ")}"><time>${range(o)}${stnSmall(o)}</time><div class="who"><div class="t">${esc(o.show)}</div><div class="d">${esc(o.dj)}${opts && opts.station ? (o.dj ? ' <span class="meta">&middot; ' : '<span class="meta">') + esc(o.stationName) + "</span>" : ""}</div></div>${star}</div>`;
   }
   function renderDay() {
     renderDayPicker();
@@ -137,7 +156,7 @@
     for (const st of state.data.stations) {
       if (state.stations.size && !state.stations.has(st.id)) continue;
       const list = occ.filter((o) => o.station === st.id && dayKey(o.start) === target && !(state.hideAuto && o.auto));
-      html += `<section class="card"><h2>${esc(st.name)}${playBtn(st)}</h2>`;
+      html += `<section class="card"><h2>${esc(st.name)}${playBtn(st)}</h2>` + staleNote(st);
       if (!st.shows || !st.shows.length) html += `<div class="meta">No schedule loaded for this station yet.</div>`;
       else if (!list.length) html += `<div class="meta">Nothing listed${state.hideAuto ? " (Auto DJ hidden)" : ""}.</div>`;
       else html += list.map((o) => slotHtml(o)).join("");
@@ -215,12 +234,12 @@
         const st = stationById(o.station);
         const pct = Math.max(0, Math.min(100, ((now - o.start) / (o.end - o.start)) * 100));
         html += `<div class="live-row"><div><div class="now-show">${esc(o.show)}</div>` +
-          `<div class="meta">${esc(o.stationName)} &middot; ${range(o)} &middot; ends in ${untilText(o.end - now)}</div></div>${st ? playBtn(st) : ""}</div>` +
+          `<div class="meta">${esc(o.stationName)} &middot; ${range(o)}${stnSpan(o)} &middot; ends in ${untilText(o.end - now)}</div></div>${st ? playBtn(st) : ""}</div>` +
           `<div class="bar" aria-hidden="true"><i style="width:${pct.toFixed(0)}%"></i></div>`;
       }
       if (d.upcoming.length) {
         html += `<div class="sub">${d.lives.length ? "Then" : "Next on"}</div>` + d.upcoming.slice(0, 4).map((o) =>
-          `<div class="slot"><time>${esc(dayLabel(o.start))}<br>${range(o)}</time><div class="who"><div class="t">${esc(o.show)}</div><div class="d meta">${esc(o.stationName)}</div></div></div>`).join("");
+          `<div class="slot"><time>${esc(dayLabel(o.start))}<br>${range(o)}${stnSmall(o)}</time><div class="who"><div class="t">${esc(o.show)}</div><div class="d meta">${esc(o.stationName)}</div></div></div>`).join("");
       } else if (!d.lives.length) {
         html += `<div class="meta">Not scheduled in the next 9 days${state.stations.size ? " on the selected stations" : ""}.</div>`;
       }
@@ -236,13 +255,32 @@
     tab.setAttribute("aria-label", n ? "My DJs, " + n + " on air now" : "My DJs");
   }
 
+  // ---------- stale-schedule warnings ----------
+  const STALE_MS = 60 * 36e5;           // 2.5 days: the scraper runs daily, so older than this means it has stopped working
+  const fWhen = (ms) => fDay.format(ms) + " " + t(ms);
+  function staleInfo(st) {
+    if (!st.shows || !st.shows.length) return null;          // already shows "No schedule loaded"
+    const ts = Date.parse(st.updated || (state.data && state.data.generated) || "");
+    const when = ts ? " Last good copy: " + fWhen(ts) + "." : "";
+    if (st.error) return "The last refresh of this schedule failed, so it may be out of date." + when;
+    if (ts && Date.now() - ts > STALE_MS) return "This schedule hasn\u2019t been refreshed for a few days and may be out of date." + when;
+    return null;
+  }
+  const staleNote = (st) => { const m = staleInfo(st); return m ? `<div class="note warn">&#9888; ${esc(m)}</div>` : ""; };
+  function renderStale() {
+    const bar = $("staleBar");
+    const bad = state.data.stations.filter((s) => staleInfo(s));
+    bar.hidden = !bad.length;
+    if (bad.length) bar.innerHTML = `&#9888; <b>Possibly out of date:</b> ${bad.map((s) => esc(s.name)).join(", ")}. Check the station&#8217;s own page for the latest times.`;
+  }
+
   // ---------- footer ----------
   function renderFoot() {
     const gen = state.data.generated ? new Date(state.data.generated) : null;
     const when = gen && !isNaN(gen) ? fDay.format(gen) + " " + t(gen.getTime()) : "unknown";
     const seed = state.data.source === "seed" ? " This is the starter copy; run the scraper to refresh it." : "";
     $("foot").innerHTML = `All times are UK time (GMT/BST), converted from each station's own time zone. Schedules last updated ${esc(when)}.${esc(seed)} ` +
-      `Shows can change at short notice, so check the station's own page too.`;
+      `Shows can change at short notice, so check the station's own page too. "Station time" also shows each station's own local time where it is known.`;
   }
 
   // ---------- live audio ----------
@@ -321,6 +359,8 @@
     else if (state.view === "my") renderMy();
     else renderFind();
     updateBadge();
+    renderStale();
+    $("stnToggle").setAttribute("aria-pressed", String(state.stnTime));
     renderPlayer();
   }
   function setView(v) {
@@ -337,6 +377,7 @@
     if (e.target.closest("#stopBtn")) return stopPlay();
     const tab = e.target.closest("nav.tabs button");
     if (tab) return setView(tab.dataset.view);
+    if (e.target.closest("#stnToggle")) { state.stnTime = !state.stnTime; store.set("stnTime", state.stnTime); return render(); }
     const go = e.target.closest("[data-goto]");
     if (go) return setView(go.dataset.goto);
 
