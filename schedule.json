@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T05:19:31Z",
+ "generated": "2026-12-02T05:23:27Z",
  "source": "scraper",
  "stations": [
   {
@@ -1156,7 +1156,8 @@
      "dj": "Johnny Latenite",
      "auto": false
     }
-   ]
+   ],
+   "updated": "2026-12-02T05:23:15Z"
   },
   {
    "id": "rockin247",
@@ -2048,7 +2049,8 @@
      "dj": "Be Bop Kaz",
      "auto": false
     }
-   ]
+   ],
+   "updated": "2026-12-02T05:23:16Z"
   },
   {
    "id": "splinterwood",
@@ -2564,7 +2566,8 @@
      "dj": "Auto DJ",
      "auto": true
     }
-   ]
+   ],
+   "updated": "2026-12-02T05:23:21Z"
   },
   {
    "id": "rockin50s",
@@ -3320,7 +3323,8 @@
      "dj": "",
      "auto": false
     }
-   ]
+   ],
+   "updated": "2026-12-02T05:23:21Z"
   },
   {
    "id": "doowop",
@@ -3495,6 +3499,14 @@
     },
     {
      "dow": 2,
+     "start": "01:00",
+     "end": "03:00",
+     "show": "Darrin's Jukebox Memories",
+     "dj": "",
+     "auto": false
+    },
+    {
+     "dow": 2,
      "start": "03:00",
      "end": "06:00",
      "show": "Evening Wind Down",
@@ -3554,14 +3566,6 @@
      "start": "22:00",
      "end": "01:00",
      "show": "Evening shadows falling",
-     "dj": "",
-     "auto": false
-    },
-    {
-     "dow": 3,
-     "start": "01:00",
-     "end": "03:00",
-     "show": "DJ Brad (A Woppin' Good Time)",
      "dj": "",
      "auto": false
     },
@@ -3845,7 +3849,8 @@
      "dj": "",
      "auto": false
     }
-   ]
+   ],
+   "updated": "2026-12-02T05:23:21Z"
   },
   {
    "id": "wwoz",
@@ -4393,7 +4398,8 @@
      "dj": "Peggy Lou",
      "auto": false
     }
-   ]
+   ],
+   "updated": "2026-12-02T05:23:22Z"
   },
   {
    "id": "zombiedog",
@@ -4461,7 +4467,8 @@
      "dj": "DJ Deevil",
      "auto": false
     }
-   ]
+   ],
+   "updated": "2026-12-02T05:23:22Z"
   },
   {
    "id": "rrb",
@@ -4470,6 +4477,7 @@
    "url": "https://rockinrhythmandbluesradio.com/schedule-usa-eastern/",
    "site": "https://rockinrhythmandbluesradio.com/schedule-usa-eastern/",
    "streams": [
+    "https://s6.voscast.com:11633/live",
     "https://rrb-stream.air2810.workers.dev",
     "http://s6.voscast.com:11632/live"
    ],
@@ -5234,7 +5242,8 @@
      "dj": "Jumpin Johnny B",
      "auto": false
     }
-   ]
+   ],
+   "updated": "2026-12-02T05:23:27Z"
   }
  ]
 }
