@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T05:23:27Z",
+ "generated": "2026-12-03T05:30:06Z",
  "source": "scraper",
  "stations": [
   {
@@ -1157,7 +1157,7 @@
      "auto": false
     }
    ],
-   "updated": "2026-12-02T05:23:15Z"
+   "updated": "2026-12-03T05:29:54Z"
   },
   {
    "id": "rockin247",
@@ -2050,7 +2050,7 @@
      "auto": false
     }
    ],
-   "updated": "2026-12-02T05:23:16Z"
+   "updated": "2026-12-03T05:29:55Z"
   },
   {
    "id": "splinterwood",
@@ -2567,7 +2567,7 @@
      "auto": true
     }
    ],
-   "updated": "2026-12-02T05:23:21Z"
+   "updated": "2026-12-03T05:29:59Z"
   },
   {
    "id": "rockin50s",
@@ -3324,7 +3324,7 @@
      "auto": false
     }
    ],
-   "updated": "2026-12-02T05:23:21Z"
+   "updated": "2026-12-03T05:30:00Z"
   },
   {
    "id": "doowop",
@@ -3571,6 +3571,14 @@
     },
     {
      "dow": 3,
+     "start": "01:00",
+     "end": "03:00",
+     "show": "DJ Brad (A Woppin' Good Time)",
+     "dj": "",
+     "auto": false
+    },
+    {
+     "dow": 3,
      "start": "03:00",
      "end": "06:00",
      "show": "Evening Wind Down",
@@ -3630,14 +3638,6 @@
      "start": "22:00",
      "end": "01:00",
      "show": "Under the streetlight",
-     "dj": "",
-     "auto": false
-    },
-    {
-     "dow": 4,
-     "start": "01:00",
-     "end": "03:00",
-     "show": "The Queen Of Doowop",
      "dj": "",
      "auto": false
     },
@@ -3850,7 +3850,7 @@
      "auto": false
     }
    ],
-   "updated": "2026-12-02T05:23:21Z"
+   "updated": "2026-12-03T05:30:00Z"
   },
   {
    "id": "wwoz",
@@ -4399,7 +4399,7 @@
      "auto": false
     }
    ],
-   "updated": "2026-12-02T05:23:22Z"
+   "updated": "2026-12-03T05:30:00Z"
   },
   {
    "id": "zombiedog",
@@ -4468,7 +4468,7 @@
      "auto": false
     }
    ],
-   "updated": "2026-12-02T05:23:22Z"
+   "updated": "2026-12-03T05:30:00Z"
   },
   {
    "id": "rrb",
@@ -5243,7 +5243,7 @@
      "auto": false
     }
    ],
-   "updated": "2026-12-02T05:23:27Z"
+   "updated": "2026-12-03T05:30:06Z"
   }
  ]
 }

@@ -1,13 +1,4 @@
 Events read from Tockify (UTC), first 7 days:
-Wed 25 Nov 03:00 -> 06:00  Evening Wind Down
-Wed 25 Nov 06:00 -> 11:00  DJ Jerry B (Backseat Memories)
-Wed 25 Nov 11:00 -> 13:00  Morning wakeup
-Wed 25 Nov 13:00 -> 15:00  Glen Fisher's Doo Wop Revival
-Wed 25 Nov 15:00 -> 17:00  King Arthur (Crown Sounds)
-Wed 25 Nov 17:00 -> 19:00  Lunch Date with Joni-O
-Wed 25 Nov 19:00 -> 22:00  Pete R's Brooklyn Sock Hop
-Wed 25 Nov 22:00 -> 01:00  Under the streetlight
-Thu 26 Nov 01:00 -> 03:00  The Queen Of Doowop
 Thu 26 Nov 03:00 -> 06:00  Evening Wind Down
 Thu 26 Nov 06:00 -> 11:00  DJ Jerry B (Backseat Memories)
 Thu 26 Nov 11:00 -> 13:00  Morning Wakeup
@@ -59,3 +50,12 @@ Tue 01 Dec 03:00 -> 06:00  Evening Wind Down
 Tue 01 Dec 06:00 -> 11:00  DJ Jerry B (Backseat Memories)
 Tue 01 Dec 11:00 -> 13:00  Morning wakeup
 Tue 01 Dec 13:00 -> 15:00  Mama Lee - Jump & Jive
+Tue 01 Dec 15:00 -> 17:00  King Arthur (Crown Sounds)
+Tue 01 Dec 17:00 -> 19:00  Lunch Date with Joni-O
+Tue 01 Dec 19:00 -> 22:00  Mike G (Mike's Wax Trax)
+Tue 01 Dec 22:00 -> 01:00  Evening shadows falling
+Wed 02 Dec 01:00 -> 03:00  DJ Brad (A Woppin' Good Time)
+Wed 02 Dec 03:00 -> 06:00  Evening Wind Down
+Wed 02 Dec 06:00 -> 11:00  DJ Jerry B (Backseat Memories)
+Wed 02 Dec 11:00 -> 13:00  Morning wakeup
+Wed 02 Dec 13:00 -> 15:00  Glen Fisher's Doo Wop Revival
