@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T05:30:06Z",
+ "generated": "2026-12-04T04:33:03Z",
  "source": "scraper",
  "stations": [
   {
@@ -1157,7 +1157,7 @@
      "auto": false
     }
    ],
-   "updated": "2026-12-03T05:29:54Z"
+   "updated": "2026-12-04T04:32:50Z"
   },
   {
    "id": "rockin247",
@@ -2050,7 +2050,7 @@
      "auto": false
     }
    ],
-   "updated": "2026-12-03T05:29:55Z"
+   "updated": "2026-12-04T04:32:51Z"
   },
   {
    "id": "splinterwood",
@@ -2567,7 +2567,7 @@
      "auto": true
     }
    ],
-   "updated": "2026-12-03T05:29:59Z"
+   "updated": "2026-12-04T04:32:56Z"
   },
   {
    "id": "rockin50s",
@@ -3324,7 +3324,7 @@
      "auto": false
     }
    ],
-   "updated": "2026-12-03T05:30:00Z"
+   "updated": "2026-12-04T04:32:56Z"
   },
   {
    "id": "doowop",
@@ -3643,6 +3643,14 @@
     },
     {
      "dow": 4,
+     "start": "01:00",
+     "end": "03:00",
+     "show": "The Queen Of Doowop",
+     "dj": "",
+     "auto": false
+    },
+    {
+     "dow": 4,
      "start": "03:00",
      "end": "06:00",
      "show": "Evening Wind Down",
@@ -3702,14 +3710,6 @@
      "start": "22:00",
      "end": "01:00",
      "show": "Mike G (Mike's Wax Trax) rebroadcast",
-     "dj": "",
-     "auto": false
-    },
-    {
-     "dow": 5,
-     "start": "01:00",
-     "end": "03:00",
-     "show": "The Rockin' Don Show",
      "dj": "",
      "auto": false
     },
@@ -3850,7 +3850,7 @@
      "auto": false
     }
    ],
-   "updated": "2026-12-03T05:30:00Z"
+   "updated": "2026-12-04T04:32:57Z"
   },
   {
    "id": "wwoz",
@@ -4399,7 +4399,7 @@
      "auto": false
     }
    ],
-   "updated": "2026-12-03T05:30:00Z"
+   "updated": "2026-12-04T04:32:57Z"
   },
   {
    "id": "zombiedog",
@@ -4468,7 +4468,7 @@
      "auto": false
     }
    ],
-   "updated": "2026-12-03T05:30:00Z"
+   "updated": "2026-12-04T04:32:57Z"
   },
   {
    "id": "rrb",
@@ -5243,7 +5243,7 @@
      "auto": false
     }
    ],
-   "updated": "2026-12-03T05:30:06Z"
+   "updated": "2026-12-04T04:33:03Z"
   }
  ]
 }
