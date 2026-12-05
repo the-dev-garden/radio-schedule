@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T04:33:03Z",
+ "generated": "2026-12-05T04:21:11Z",
  "source": "scraper",
  "stations": [
   {
@@ -991,10 +991,10 @@
     {
      "dow": 6,
      "start": "00:00",
-     "end": "01:00",
-     "show": "To the World",
-     "dj": "Auto DJ",
-     "auto": true
+     "end": "02:00",
+     "show": "Rockin Show",
+     "dj": "Rock The Bop",
+     "auto": false
     },
     {
      "dow": 6,
@@ -1119,10 +1119,10 @@
     {
      "dow": 6,
      "start": "17:00",
-     "end": "18:00",
-     "show": "To the World",
-     "dj": "Auto DJ",
-     "auto": true
+     "end": "19:00",
+     "show": "Rockin Show",
+     "dj": "Rock the Bop",
+     "auto": false
     },
     {
      "dow": 6,
@@ -1157,7 +1157,7 @@
      "auto": false
     }
    ],
-   "updated": "2026-12-04T04:32:50Z"
+   "updated": "2026-12-05T04:20:58Z"
   },
   {
    "id": "rockin247",
@@ -2050,7 +2050,7 @@
      "auto": false
     }
    ],
-   "updated": "2026-12-04T04:32:51Z"
+   "updated": "2026-12-05T04:20:59Z"
   },
   {
    "id": "splinterwood",
@@ -2567,7 +2567,7 @@
      "auto": true
     }
    ],
-   "updated": "2026-12-04T04:32:56Z"
+   "updated": "2026-12-05T04:21:04Z"
   },
   {
    "id": "rockin50s",
@@ -3324,7 +3324,7 @@
      "auto": false
     }
    ],
-   "updated": "2026-12-04T04:32:56Z"
+   "updated": "2026-12-05T04:21:05Z"
   },
   {
    "id": "doowop",
@@ -3715,6 +3715,14 @@
     },
     {
      "dow": 5,
+     "start": "01:00",
+     "end": "03:00",
+     "show": "The Rockin' Don Show",
+     "dj": "",
+     "auto": false
+    },
+    {
+     "dow": 5,
      "start": "03:00",
      "end": "06:00",
      "show": "Evening Wind Down",
@@ -3774,14 +3782,6 @@
      "start": "22:00",
      "end": "01:00",
      "show": "Ken Mitchell's Treasure Chest",
-     "dj": "",
-     "auto": false
-    },
-    {
-     "dow": 6,
-     "start": "01:00",
-     "end": "03:00",
-     "show": "Glen Fisher's Doo Wop Revival",
      "dj": "",
      "auto": false
     },
@@ -3850,7 +3850,7 @@
      "auto": false
     }
    ],
-   "updated": "2026-12-04T04:32:57Z"
+   "updated": "2026-12-05T04:21:05Z"
   },
   {
    "id": "wwoz",
@@ -4399,7 +4399,7 @@
      "auto": false
     }
    ],
-   "updated": "2026-12-04T04:32:57Z"
+   "updated": "2026-12-05T04:21:05Z"
   },
   {
    "id": "zombiedog",
@@ -4468,7 +4468,7 @@
      "auto": false
     }
    ],
-   "updated": "2026-12-04T04:32:57Z"
+   "updated": "2026-12-05T04:21:05Z"
   },
   {
    "id": "rrb",
@@ -5243,7 +5243,7 @@
      "auto": false
     }
    ],
-   "updated": "2026-12-04T04:33:03Z"
+   "updated": "2026-12-05T04:21:11Z"
   }
  ]
 }
