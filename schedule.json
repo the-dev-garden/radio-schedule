@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T04:21:11Z",
+ "generated": "2026-12-06T04:14:28Z",
  "source": "scraper",
  "stations": [
   {
@@ -472,8 +472,8 @@
      "dow": 2,
      "start": "18:00",
      "end": "19:00",
-     "show": "Coming Soon",
-     "dj": "New DJ",
+     "show": "Diner Hour",
+     "dj": "Lince & Illinios B",
      "auto": false
     },
     {
@@ -1064,8 +1064,8 @@
      "dow": 6,
      "start": "10:00",
      "end": "11:00",
-     "show": "Coming Soon",
-     "dj": "New DJ",
+     "show": "Diner Hour",
+     "dj": "Lince & Illinios B",
      "auto": false
     },
     {
@@ -1157,7 +1157,7 @@
      "auto": false
     }
    ],
-   "updated": "2026-12-05T04:20:58Z"
+   "updated": "2026-12-06T04:14:16Z"
   },
   {
    "id": "rockin247",
@@ -2050,7 +2050,7 @@
      "auto": false
     }
    ],
-   "updated": "2026-12-05T04:20:59Z"
+   "updated": "2026-12-06T04:14:17Z"
   },
   {
    "id": "splinterwood",
@@ -2567,7 +2567,7 @@
      "auto": true
     }
    ],
-   "updated": "2026-12-05T04:21:04Z"
+   "updated": "2026-12-06T04:14:21Z"
   },
   {
    "id": "rockin50s",
@@ -3324,7 +3324,7 @@
      "auto": false
     }
    ],
-   "updated": "2026-12-05T04:21:05Z"
+   "updated": "2026-12-06T04:14:21Z"
   },
   {
    "id": "doowop",
@@ -3337,14 +3337,6 @@
     "http://66.59.109.208:8000/;stream.mp3?sid=2"
    ],
    "shows": [
-    {
-     "dow": 0,
-     "start": "01:00",
-     "end": "04:00",
-     "show": "Saturday Night Romance",
-     "dj": "",
-     "auto": false
-    },
     {
      "dow": 0,
      "start": "04:00",
@@ -3787,6 +3779,14 @@
     },
     {
      "dow": 6,
+     "start": "01:00",
+     "end": "03:00",
+     "show": "Glen Fisher's Doo Wop Revival",
+     "dj": "",
+     "auto": false
+    },
+    {
+     "dow": 6,
      "start": "03:00",
      "end": "06:00",
      "show": "Evening Wind Down",
@@ -3850,7 +3850,7 @@
      "auto": false
     }
    ],
-   "updated": "2026-12-05T04:21:05Z"
+   "updated": "2026-12-06T04:14:22Z"
   },
   {
    "id": "wwoz",
@@ -4399,7 +4399,7 @@
      "auto": false
     }
    ],
-   "updated": "2026-12-05T04:21:05Z"
+   "updated": "2026-12-06T04:14:22Z"
   },
   {
    "id": "zombiedog",
@@ -4468,7 +4468,7 @@
      "auto": false
     }
    ],
-   "updated": "2026-12-05T04:21:05Z"
+   "updated": "2026-12-06T04:14:22Z"
   },
   {
    "id": "rrb",
@@ -5243,7 +5243,7 @@
      "auto": false
     }
    ],
-   "updated": "2026-12-05T04:21:11Z"
+   "updated": "2026-12-06T04:14:28Z"
   }
  ]
 }
