@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T04:14:28Z",
+ "generated": "2026-12-07T04:33:00Z",
  "source": "scraper",
  "stations": [
   {
@@ -1056,8 +1056,8 @@
      "dow": 6,
      "start": "09:00",
      "end": "10:00",
-     "show": "Rockabilly Hayride",
-     "dj": "Suncat Slim",
+     "show": "Shindig Show",
+     "dj": "Big Paul",
      "auto": false
     },
     {
@@ -1072,8 +1072,8 @@
      "dow": 6,
      "start": "11:00",
      "end": "12:00",
-     "show": "Shindig Show",
-     "dj": "Big Paul",
+     "show": "Sound of the Fifties",
+     "dj": "Rockin Nico",
      "auto": false
     },
     {
@@ -1157,7 +1157,7 @@
      "auto": false
     }
    ],
-   "updated": "2026-12-06T04:14:16Z"
+   "updated": "2026-12-07T04:32:52Z"
   },
   {
    "id": "rockin247",
@@ -1316,7 +1316,7 @@
     {
      "dow": 1,
      "start": "06:00",
-     "end": "08:00",
+     "end": "07:00",
      "show": "Drag Strip with Strop",
      "dj": "DJ Strop (London)",
      "auto": false
@@ -1437,8 +1437,8 @@
      "dow": 2,
      "start": "03:00",
      "end": "04:00",
-     "show": "Fluff On The Needle - Jivin' Jim Dandy",
-     "dj": "Fluff On The Needle - Jivin' Jim Dandy",
+     "show": "Carries Crazy Party",
+     "dj": "Carries Crazy Party",
      "auto": false
     },
     {
@@ -1581,8 +1581,8 @@
      "dow": 3,
      "start": "11:00",
      "end": "12:00",
-     "show": "Carries Crazy Party",
-     "dj": "Carries Crazy Party",
+     "show": "Jezebel",
+     "dj": "Jezebel",
      "auto": false
     },
     {
@@ -1660,7 +1660,7 @@
     {
      "dow": 3,
      "start": "22:00",
-     "end": "00:00",
+     "end": "23:00",
      "show": "Drag Strip with Strop",
      "dj": "DJ Strop (London)",
      "auto": false
@@ -1741,8 +1741,8 @@
      "dow": 4,
      "start": "19:00",
      "end": "20:00",
-     "show": "Jezebel",
-     "dj": "Jezebel",
+     "show": "Tanja Trouble",
+     "dj": "Tanja Trouble",
      "auto": false
     },
     {
@@ -1869,8 +1869,8 @@
      "dow": 5,
      "start": "17:00",
      "end": "18:00",
-     "show": "Tanja Trouble",
-     "dj": "Tanja Trouble",
+     "show": "Fluff On The Needle - Jivin' Jim Dandy",
+     "dj": "Fluff On The Needle - Jivin' Jim Dandy",
      "auto": false
     },
     {
@@ -2004,7 +2004,7 @@
     {
      "dow": 6,
      "start": "17:00",
-     "end": "19:00",
+     "end": "18:00",
      "show": "Drag Strip with Strop",
      "dj": "DJ Strop (London)",
      "auto": false
@@ -2050,7 +2050,7 @@
      "auto": false
     }
    ],
-   "updated": "2026-12-06T04:14:17Z"
+   "updated": "2026-12-07T04:32:52Z"
   },
   {
    "id": "splinterwood",
@@ -2567,7 +2567,8 @@
      "auto": true
     }
    ],
-   "updated": "2026-12-06T04:14:21Z"
+   "updated": "2026-12-06T04:14:21Z",
+   "error": "RuntimeError(\"day tabs never appeared (Page.goto: net::ERR_SSL_PROTOCOL_ERROR at https://www.splinterwoodradio.uk/). Page problems: ['requestfailed: https://www"
   },
   {
    "id": "rockin50s",
@@ -3324,7 +3325,7 @@
      "auto": false
     }
    ],
-   "updated": "2026-12-06T04:14:21Z"
+   "updated": "2026-12-07T04:32:54Z"
   },
   {
    "id": "doowop",
@@ -3337,6 +3338,14 @@
     "http://66.59.109.208:8000/;stream.mp3?sid=2"
    ],
    "shows": [
+    {
+     "dow": 0,
+     "start": "01:00",
+     "end": "04:00",
+     "show": "Saturday Night Romance",
+     "dj": "",
+     "auto": false
+    },
     {
      "dow": 0,
      "start": "04:00",
@@ -3407,22 +3416,6 @@
      "end": "01:00",
      "show": "Vocal Point - a capella",
      "dj": "DJ Lou",
-     "auto": false
-    },
-    {
-     "dow": 1,
-     "start": "01:00",
-     "end": "02:00",
-     "show": "Ned's Sunday Evening Classics",
-     "dj": "",
-     "auto": false
-    },
-    {
-     "dow": 1,
-     "start": "02:00",
-     "end": "04:00",
-     "show": "King Arthur",
-     "dj": "",
      "auto": false
     },
     {
@@ -3850,7 +3843,7 @@
      "auto": false
     }
    ],
-   "updated": "2026-12-06T04:14:22Z"
+   "updated": "2026-12-07T04:32:54Z"
   },
   {
    "id": "wwoz",
@@ -4399,7 +4392,7 @@
      "auto": false
     }
    ],
-   "updated": "2026-12-06T04:14:22Z"
+   "updated": "2026-12-07T04:32:54Z"
   },
   {
    "id": "zombiedog",
@@ -4468,7 +4461,7 @@
      "auto": false
     }
    ],
-   "updated": "2026-12-06T04:14:22Z"
+   "updated": "2026-12-07T04:32:54Z"
   },
   {
    "id": "rrb",
@@ -5243,7 +5236,7 @@
      "auto": false
     }
    ],
-   "updated": "2026-12-06T04:14:28Z"
+   "updated": "2026-12-07T04:33:00Z"
   }
  ]
 }
