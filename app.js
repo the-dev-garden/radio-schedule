@@ -286,6 +286,12 @@
   // ---------- live audio ----------
   const audio = new Audio();
   audio.preload = "none";
+  // Volume: saved between visits. iPhones/iPads ignore audio.volume (hardware buttons only), so hide the slider there.
+  let volume = Number(store.get("volume", 1));
+  if (!(volume >= 0 && volume <= 1)) volume = 1;
+  audio.volume = volume;
+  const canVolume = (() => { try { audio.volume = 0.5; const ok = audio.volume === 0.5; audio.volume = volume; return ok; } catch (e) { return false; } })();
+  let draggingVol = false;
   let tryList = [], tryIdx = 0;
   const fresh = (u) => u.replace(/([?&](?:t|nocache)=)\d+/, "$1" + Date.now()); // cache-busters
 
@@ -325,6 +331,7 @@
   function renderPlayer() {
     const box = $("player");
     if (!box) return;
+    if (draggingVol && state.playing) return; // don't rebuild the slider while it's being dragged
     if (!state.playing || !state.data) {
       box.hidden = true; document.body.classList.remove("has-player"); return;
     }
@@ -339,7 +346,8 @@
     } else {
       status = (state.pstatus === "Playing live" ? '<span class="eq">&#9679;</span> ' : "") + esc(state.pstatus || "") + (onAir ? " &middot; " + esc(onAir) : "");
     }
-    box.innerHTML = `<button class="play" id="stopBtn" aria-pressed="true" aria-label="Stop" title="Stop">&#9632;</button><div class="pinfo"><b>${esc(st.name)}</b><span class="meta">${status}</span></div>`;
+    box.innerHTML = `<button class="play" id="stopBtn" aria-pressed="true" aria-label="Stop" title="Stop">&#9632;</button><div class="pinfo"><b>${esc(st.name)}</b><span class="meta">${status}</span></div>` +
+      (canVolume ? `<label class="vol" title="Volume"><span aria-hidden="true">${volume === 0 ? "&#128263;" : "&#128265;"}</span><input type="range" id="vol" min="0" max="100" step="1" value="${Math.round(volume * 100)}" aria-label="Volume"></label>` : "");
     box.hidden = false; document.body.classList.add("has-player");
     if ("mediaSession" in navigator && window.MediaMetadata) {
       try {
@@ -371,6 +379,18 @@
   }
 
   // ---------- events ----------
+  document.addEventListener("input", (e) => {
+    if (e.target.id !== "vol") return;
+    volume = e.target.value / 100;
+    audio.volume = volume;
+    store.set("volume", volume);
+    const ic = e.target.previousElementSibling;
+    if (ic) ic.innerHTML = volume === 0 ? "&#128263;" : "&#128265;";
+  });
+  document.addEventListener("pointerdown", (e) => { if (e.target.id === "vol") draggingVol = true; });
+  document.addEventListener("pointerup", () => { draggingVol = false; });
+  document.addEventListener("pointercancel", () => { draggingVol = false; });
+  document.addEventListener("change", (e) => { if (e.target.id === "vol") draggingVol = false; });
   document.addEventListener("click", (e) => {
     const pb = e.target.closest("[data-play]");
     if (pb) return togglePlay(pb.dataset.play);
