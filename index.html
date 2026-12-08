@@ -139,6 +139,10 @@ time small.stn{display:block;font-size:.74rem;line-height:1.25;margin-top:1px}
 #player .pinfo b{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 #player .pinfo .meta{overflow-wrap:anywhere}
 #player .eq{color:var(--ok)}
+#player .pinfo{flex:1}
+#player .vol{display:flex;align-items:center;gap:6px;flex:0 0 auto}
+#player .vol input{width:110px;accent-color:var(--accent2);touch-action:none}
+@media (max-width:420px){#player .vol input{width:80px}}
 body.has-player{padding-bottom:calc(140px + env(safe-area-inset-bottom))}
 @media (min-width:900px){#player{bottom:0}body.has-player{padding-bottom:84px}}
 footer{max-width:1400px;margin:8px auto 0;padding:0 16px 24px;color:var(--muted);font-size:.82rem}
