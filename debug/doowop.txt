@@ -1,13 +1,4 @@
 Events read from Tockify (UTC), first 7 days:
-Tue 01 Dec 03:00 -> 06:00  Evening Wind Down
-Tue 01 Dec 06:00 -> 11:00  DJ Jerry B (Backseat Memories)
-Tue 01 Dec 11:00 -> 13:00  Morning wakeup
-Tue 01 Dec 13:00 -> 15:00  Mama Lee - Jump & Jive
-Tue 01 Dec 15:00 -> 17:00  King Arthur (Crown Sounds)
-Tue 01 Dec 17:00 -> 19:00  Lunch Date with Joni-O
-Tue 01 Dec 19:00 -> 22:00  Mike G (Mike's Wax Trax)
-Tue 01 Dec 22:00 -> 01:00  Evening shadows falling
-Wed 02 Dec 01:00 -> 03:00  DJ Brad (A Woppin' Good Time)
 Wed 02 Dec 03:00 -> 06:00  Evening Wind Down
 Wed 02 Dec 06:00 -> 11:00  DJ Jerry B (Backseat Memories)
 Wed 02 Dec 11:00 -> 13:00  Morning wakeup
@@ -59,3 +50,12 @@ Mon 07 Dec 04:00 -> 06:00  Squire's Night Train Memories - sounds of the cities
 Mon 07 Dec 06:00 -> 11:00  DJ Jerry B (Backseat Memories)
 Mon 07 Dec 11:00 -> 13:00  Morning Wakeup
 Mon 07 Dec 13:00 -> 15:00  Morning Wakeup
+Mon 07 Dec 15:00 -> 17:00  King Arthur (Crown Sounds)
+Mon 07 Dec 17:00 -> 19:00  Lunch Date with Joni-O
+Mon 07 Dec 19:00 -> 22:00  Afternoon dance party
+Mon 07 Dec 22:00 -> 01:00  Under the Streetlight (rebroadcast)
+Tue 08 Dec 01:00 -> 03:00  Darrin's Jukebox Memories
+Tue 08 Dec 03:00 -> 06:00  Evening Wind Down
+Tue 08 Dec 06:00 -> 11:00  DJ Jerry B (Backseat Memories)
+Tue 08 Dec 11:00 -> 13:00  Morning wakeup
+Tue 08 Dec 13:00 -> 15:00  Mama Lee - Jump & Jive

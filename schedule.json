@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T04:24:24Z",
+ "generated": "2026-12-09T04:47:38Z",
  "source": "scraper",
  "stations": [
   {
@@ -1157,7 +1157,7 @@
      "auto": false
     }
    ],
-   "updated": "2026-12-08T04:24:13Z"
+   "updated": "2026-12-09T04:47:29Z"
   },
   {
    "id": "rockin247",
@@ -2050,7 +2050,7 @@
      "auto": false
     }
    ],
-   "updated": "2026-12-08T04:24:13Z"
+   "updated": "2026-12-09T04:47:30Z"
   },
   {
    "id": "splinterwood",
@@ -2567,7 +2567,8 @@
      "auto": true
     }
    ],
-   "updated": "2026-12-08T04:24:17Z"
+   "updated": "2026-12-08T04:24:17Z",
+   "error": "RuntimeError(\"day tabs never appeared (Page.goto: net::ERR_SSL_PROTOCOL_ERROR at https://www.splinterwoodradio.uk/). Page problems: ['requestfailed: https://www"
   },
   {
    "id": "rockin50s",
@@ -3324,7 +3325,7 @@
      "auto": false
     }
    ],
-   "updated": "2026-12-08T04:24:18Z"
+   "updated": "2026-12-09T04:47:32Z"
   },
   {
    "id": "doowop",
@@ -3499,6 +3500,14 @@
     },
     {
      "dow": 2,
+     "start": "01:00",
+     "end": "03:00",
+     "show": "Darrin's Jukebox Memories",
+     "dj": "",
+     "auto": false
+    },
+    {
+     "dow": 2,
      "start": "03:00",
      "end": "06:00",
      "show": "Evening Wind Down",
@@ -3558,14 +3567,6 @@
      "start": "22:00",
      "end": "01:00",
      "show": "Evening shadows falling",
-     "dj": "",
-     "auto": false
-    },
-    {
-     "dow": 3,
-     "start": "01:00",
-     "end": "03:00",
-     "show": "DJ Brad (A Woppin' Good Time)",
      "dj": "",
      "auto": false
     },
@@ -3850,7 +3851,7 @@
      "auto": false
     }
    ],
-   "updated": "2026-12-08T04:24:18Z"
+   "updated": "2026-12-09T04:47:32Z"
   },
   {
    "id": "wwoz",
@@ -4399,7 +4400,7 @@
      "auto": false
     }
    ],
-   "updated": "2026-12-08T04:24:18Z"
+   "updated": "2026-12-09T04:47:33Z"
   },
   {
    "id": "zombiedog",
@@ -4468,7 +4469,7 @@
      "auto": false
     }
    ],
-   "updated": "2026-12-08T04:24:18Z"
+   "updated": "2026-12-09T04:47:33Z"
   },
   {
    "id": "rrb",
@@ -5243,7 +5244,7 @@
      "auto": false
     }
    ],
-   "updated": "2026-12-08T04:24:24Z"
+   "updated": "2026-12-09T04:47:38Z"
   }
  ]
 }
