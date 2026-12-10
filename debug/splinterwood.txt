@@ -1,3 +1,134 @@
-ERROR: RuntimeError("day tabs never appeared (Page.goto: net::ERR_SSL_PROTOCOL_ERROR at https://www.splinterwoodradio.uk/). Page problems: ['requestfailed: https://www.splinterwoodradio.uk/']")
+Sample of what the scraper read (first 3 slots per day):
 
+TAB 'MON': 10 slots
+00:00 – 08:00
+DJ
+Auto DJ
+Non-stop rock'n'roll, no presenter
+On air
+---
+08:00 – 10:00
+L
+Rock N Roll Heaven
+Leon
+On air
+---
+10:00 – 12:00
+A
+Fools Paradise
+Adrian
+On air
 
+TAB 'TUE': 9 slots
+00:00 – 08:00
+DJ
+Auto DJ
+Non-stop rock'n'roll, no presenter
+On air
+---
+08:00 – 10:00
+AB
+Boppin Bats
+Arron Battin
+On air
+---
+10:00 – 12:00
+PO
+Rockin With Mr Orr
+Paul Orr
+On air
+
+TAB 'WED': 9 slots
+00:00 – 08:00
+DJ
+Auto DJ
+Non-stop rock'n'roll, no presenter
+On air
+---
+08:00 – 10:00
+BB
+The Master
+Barry Bates
+On air
+---
+10:00 – 11:00
+WJ
+21st Century Rock N Roll
+Whiskey Jean & Matt
+On air
+
+TAB 'THU': 9 slots
+00:00 – 08:00
+DJ
+Auto DJ
+Non-stop rock'n'roll, no presenter
+On air
+---
+08:00 – 10:00
+WB
+Finns & Chrome Breakfast Show
+Wayne Brown
+On air
+---
+10:00 – 12:00
+DN
+Rhythm Revue
+DJ Neil King
+On air
+
+TAB 'FRI': 9 slots
+00:00 – 08:00
+DJ
+Auto DJ
+Non-stop rock'n'roll, no presenter
+On air
+---
+08:00 – 10:00
+MV
+Friday Breakfast
+Mark V
+On air
+---
+10:00 – 12:00
+P
+The Rockin Man
+Paul
+On air
+
+TAB 'SAT': 9 slots
+00:00 – 08:30
+DJ
+Auto DJ
+Non-stop rock'n'roll, no presenter
+On air
+---
+08:30 – 10:00
+PH
+Waking Up The Weekend
+Pete Harden
+On air
+---
+10:00 – 12:00
+PE
+Blast From The Past
+Paul Egan
+On air
+
+TAB 'SUN': 8 slots
+00:00 – 09:00
+DJ
+Auto DJ
+Non-stop rock'n'roll, no presenter
+On air
+---
+09:00 – 11:30
+SE
+Sunday Breakfast
+Stuart Everett
+On air
+---
+11:30 – 14:00
+RE
+Don't Knock The Rock
+Rockin Eddie
+On air

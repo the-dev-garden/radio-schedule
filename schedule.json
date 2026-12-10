@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T04:47:38Z",
+ "generated": "2026-12-10T05:01:20Z",
  "source": "scraper",
  "stations": [
   {
@@ -1157,7 +1157,7 @@
      "auto": false
     }
    ],
-   "updated": "2026-12-09T04:47:29Z"
+   "updated": "2026-12-10T05:01:06Z"
   },
   {
    "id": "rockin247",
@@ -2050,7 +2050,7 @@
      "auto": false
     }
    ],
-   "updated": "2026-12-09T04:47:30Z"
+   "updated": "2026-12-10T05:01:07Z"
   },
   {
    "id": "splinterwood",
@@ -2567,8 +2567,7 @@
      "auto": true
     }
    ],
-   "updated": "2026-12-08T04:24:17Z",
-   "error": "RuntimeError(\"day tabs never appeared (Page.goto: net::ERR_SSL_PROTOCOL_ERROR at https://www.splinterwoodradio.uk/). Page problems: ['requestfailed: https://www"
+   "updated": "2026-12-10T05:01:13Z"
   },
   {
    "id": "rockin50s",
@@ -3325,7 +3324,7 @@
      "auto": false
     }
    ],
-   "updated": "2026-12-09T04:47:32Z"
+   "updated": "2026-12-10T05:01:13Z"
   },
   {
    "id": "doowop",
@@ -3572,6 +3571,14 @@
     },
     {
      "dow": 3,
+     "start": "01:00",
+     "end": "03:00",
+     "show": "DJ Brad (A Woppin' Good Time)",
+     "dj": "",
+     "auto": false
+    },
+    {
+     "dow": 3,
      "start": "03:00",
      "end": "06:00",
      "show": "Evening Wind Down",
@@ -3631,14 +3638,6 @@
      "start": "22:00",
      "end": "01:00",
      "show": "Under the streetlight",
-     "dj": "",
-     "auto": false
-    },
-    {
-     "dow": 4,
-     "start": "01:00",
-     "end": "03:00",
-     "show": "The Queen Of Doowop",
      "dj": "",
      "auto": false
     },
@@ -3851,7 +3850,7 @@
      "auto": false
     }
    ],
-   "updated": "2026-12-09T04:47:32Z"
+   "updated": "2026-12-10T05:01:14Z"
   },
   {
    "id": "wwoz",
@@ -4400,7 +4399,7 @@
      "auto": false
     }
    ],
-   "updated": "2026-12-09T04:47:33Z"
+   "updated": "2026-12-10T05:01:14Z"
   },
   {
    "id": "zombiedog",
@@ -4469,7 +4468,7 @@
      "auto": false
     }
    ],
-   "updated": "2026-12-09T04:47:33Z"
+   "updated": "2026-12-10T05:01:14Z"
   },
   {
    "id": "rrb",
@@ -5244,7 +5243,7 @@
      "auto": false
     }
    ],
-   "updated": "2026-12-09T04:47:38Z"
+   "updated": "2026-12-10T05:01:20Z"
   }
  ]
 }
