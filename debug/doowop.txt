@@ -1,13 +1,4 @@
 Events read from Tockify (UTC), first 7 days:
-Thu 03 Dec 03:00 -> 06:00  Evening Wind Down
-Thu 03 Dec 06:00 -> 11:00  DJ Jerry B (Backseat Memories)
-Thu 03 Dec 11:00 -> 13:00  Morning Wakeup
-Thu 03 Dec 13:00 -> 15:00  CDR Greg's Golden Age of RnR
-Thu 03 Dec 15:00 -> 17:00  King Arthur (Crown Sounds)
-Thu 03 Dec 17:00 -> 19:00  Lunch Date with Joni-O
-Thu 03 Dec 19:00 -> 22:00  Arlene's Rockin' Kitchen
-Thu 03 Dec 22:00 -> 01:00  Mike G (Mike's Wax Trax) rebroadcast
-Fri 04 Dec 01:00 -> 03:00  The Rockin' Don Show
 Fri 04 Dec 03:00 -> 06:00  Evening Wind Down
 Fri 04 Dec 06:00 -> 11:00  DJ Jerry B (Backseat Memories)
 Fri 04 Dec 11:00 -> 13:00  Morning wakeup
@@ -59,3 +50,12 @@ Wed 09 Dec 03:00 -> 06:00  Evening Wind Down
 Wed 09 Dec 06:00 -> 11:00  DJ Jerry B (Backseat Memories)
 Wed 09 Dec 11:00 -> 13:00  Morning wakeup
 Wed 09 Dec 13:00 -> 15:00  Glen Fisher's Doo Wop Revival
+Wed 09 Dec 15:00 -> 17:00  King Arthur (Crown Sounds)
+Wed 09 Dec 17:00 -> 19:00  Lunch Date with Joni-O
+Wed 09 Dec 19:00 -> 22:00  Pete R's Brooklyn Sock Hop
+Wed 09 Dec 22:00 -> 01:00  Under the streetlight
+Thu 10 Dec 01:00 -> 03:00  The Queen Of Doowop
+Thu 10 Dec 03:00 -> 06:00  Evening Wind Down
+Thu 10 Dec 06:00 -> 11:00  DJ Jerry B (Backseat Memories)
+Thu 10 Dec 11:00 -> 13:00  Morning Wakeup
+Thu 10 Dec 13:00 -> 15:00  CDR Greg's Golden Age of RnR
