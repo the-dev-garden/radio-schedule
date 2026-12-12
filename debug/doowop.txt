@@ -1,13 +1,4 @@
 Events read from Tockify (UTC), first 7 days:
-Fri 04 Dec 03:00 -> 06:00  Evening Wind Down
-Fri 04 Dec 06:00 -> 11:00  DJ Jerry B (Backseat Memories)
-Fri 04 Dec 11:00 -> 13:00  Morning wakeup
-Fri 04 Dec 13:00 -> 15:00  DJ Brad (A Woppin' Good Time)
-Fri 04 Dec 15:00 -> 17:00  King Arthur (Crown Sounds)
-Fri 04 Dec 17:00 -> 19:00  Lunch Date with Joni-O
-Fri 04 Dec 19:00 -> 22:00  Dr D WFIT Show. Doowop, Soul and Rock & Roll (Live)
-Fri 04 Dec 22:00 -> 01:00  Ken Mitchell's Treasure Chest
-Sat 05 Dec 01:00 -> 03:00  Glen Fisher's Doo Wop Revival
 Sat 05 Dec 03:00 -> 06:00  Evening Wind Down
 Sat 05 Dec 06:00 -> 10:00  DJ Jerry B (Backseat Memories)
 Sat 05 Dec 10:00 -> 14:00  Morning wake
@@ -59,3 +50,12 @@ Thu 10 Dec 03:00 -> 06:00  Evening Wind Down
 Thu 10 Dec 06:00 -> 11:00  DJ Jerry B (Backseat Memories)
 Thu 10 Dec 11:00 -> 13:00  Morning Wakeup
 Thu 10 Dec 13:00 -> 15:00  CDR Greg's Golden Age of RnR
+Thu 10 Dec 15:00 -> 17:00  King Arthur (Crown Sounds)
+Thu 10 Dec 17:00 -> 19:00  Lunch Date with Joni-O
+Thu 10 Dec 19:00 -> 22:00  Arlene's Rockin' Kitchen
+Thu 10 Dec 22:00 -> 01:00  Mike G (Mike's Wax Trax) rebroadcast
+Fri 11 Dec 01:00 -> 03:00  The Rockin' Don Show
+Fri 11 Dec 03:00 -> 06:00  Evening Wind Down
+Fri 11 Dec 06:00 -> 11:00  DJ Jerry B (Backseat Memories)
+Fri 11 Dec 11:00 -> 13:00  Morning wakeup
+Fri 11 Dec 13:00 -> 15:00  DJ Brad (A Woppin' Good Time)

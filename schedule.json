@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T04:54:32Z",
+ "generated": "2026-12-12T04:46:27Z",
  "source": "scraper",
  "stations": [
   {
@@ -1157,7 +1157,7 @@
      "auto": false
     }
    ],
-   "updated": "2026-12-11T04:54:20Z"
+   "updated": "2026-12-12T04:46:12Z"
   },
   {
    "id": "rockin247",
@@ -2050,7 +2050,7 @@
      "auto": false
     }
    ],
-   "updated": "2026-12-11T04:54:21Z"
+   "updated": "2026-12-12T04:46:13Z"
   },
   {
    "id": "splinterwood",
@@ -2567,7 +2567,7 @@
      "auto": true
     }
    ],
-   "updated": "2026-12-11T04:54:25Z"
+   "updated": "2026-12-12T04:46:17Z"
   },
   {
    "id": "rockin50s",
@@ -3324,7 +3324,8 @@
      "auto": false
     }
    ],
-   "updated": "2026-12-11T04:54:26Z"
+   "updated": "2026-12-11T04:54:26Z",
+   "error": "only 0 shows parsed (expected 25+)"
   },
   {
    "id": "doowop",
@@ -3715,6 +3716,14 @@
     },
     {
      "dow": 5,
+     "start": "01:00",
+     "end": "03:00",
+     "show": "The Rockin' Don Show",
+     "dj": "",
+     "auto": false
+    },
+    {
+     "dow": 5,
      "start": "03:00",
      "end": "06:00",
      "show": "Evening Wind Down",
@@ -3774,14 +3783,6 @@
      "start": "22:00",
      "end": "01:00",
      "show": "Ken Mitchell's Treasure Chest",
-     "dj": "",
-     "auto": false
-    },
-    {
-     "dow": 6,
-     "start": "01:00",
-     "end": "03:00",
-     "show": "Glen Fisher's Doo Wop Revival",
      "dj": "",
      "auto": false
     },
@@ -3850,7 +3851,7 @@
      "auto": false
     }
    ],
-   "updated": "2026-12-11T04:54:26Z"
+   "updated": "2026-12-12T04:46:22Z"
   },
   {
    "id": "wwoz",
@@ -4399,7 +4400,7 @@
      "auto": false
     }
    ],
-   "updated": "2026-12-11T04:54:26Z"
+   "updated": "2026-12-12T04:46:22Z"
   },
   {
    "id": "zombiedog",
@@ -4468,7 +4469,7 @@
      "auto": false
     }
    ],
-   "updated": "2026-12-11T04:54:26Z"
+   "updated": "2026-12-12T04:46:22Z"
   },
   {
    "id": "rrb",
@@ -5243,7 +5244,7 @@
      "auto": false
     }
    ],
-   "updated": "2026-12-11T04:54:32Z"
+   "updated": "2026-12-12T04:46:27Z"
   }
  ]
 }
