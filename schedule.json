@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T04:46:27Z",
+ "generated": "2026-12-13T05:08:56Z",
  "source": "scraper",
  "stations": [
   {
@@ -1157,7 +1157,7 @@
      "auto": false
     }
    ],
-   "updated": "2026-12-12T04:46:12Z"
+   "updated": "2026-12-13T05:08:44Z"
   },
   {
    "id": "rockin247",
@@ -2011,6 +2011,14 @@
     },
     {
      "dow": 6,
+     "start": "18:00",
+     "end": "19:00",
+     "show": "Rockin Daddy-O",
+     "dj": "Rockin Daddy-O",
+     "auto": false
+    },
+    {
+     "dow": 6,
      "start": "19:00",
      "end": "20:00",
      "show": "DJ Dr Nate",
@@ -2050,7 +2058,7 @@
      "auto": false
     }
    ],
-   "updated": "2026-12-12T04:46:13Z"
+   "updated": "2026-12-13T05:08:44Z"
   },
   {
    "id": "splinterwood",
@@ -2567,7 +2575,7 @@
      "auto": true
     }
    ],
-   "updated": "2026-12-12T04:46:17Z"
+   "updated": "2026-12-13T05:08:48Z"
   },
   {
    "id": "rockin50s",
@@ -3324,8 +3332,7 @@
      "auto": false
     }
    ],
-   "updated": "2026-12-11T04:54:26Z",
-   "error": "only 0 shows parsed (expected 25+)"
+   "updated": "2026-12-13T05:08:49Z"
   },
   {
    "id": "doowop",
@@ -3338,22 +3345,6 @@
     "http://66.59.109.208:8000/;stream.mp3?sid=2"
    ],
    "shows": [
-    {
-     "dow": 0,
-     "start": "01:00",
-     "end": "04:00",
-     "show": "Saturday Night Romance",
-     "dj": "",
-     "auto": false
-    },
-    {
-     "dow": 0,
-     "start": "04:00",
-     "end": "05:00",
-     "show": "Lou's Blues & Beyond",
-     "dj": "",
-     "auto": false
-    },
     {
      "dow": 0,
      "start": "06:00",
@@ -3788,6 +3779,14 @@
     },
     {
      "dow": 6,
+     "start": "01:00",
+     "end": "03:00",
+     "show": "Glen Fisher's Doo Wop Revival",
+     "dj": "",
+     "auto": false
+    },
+    {
+     "dow": 6,
      "start": "03:00",
      "end": "06:00",
      "show": "Evening Wind Down",
@@ -3851,7 +3850,7 @@
      "auto": false
     }
    ],
-   "updated": "2026-12-12T04:46:22Z"
+   "updated": "2026-12-13T05:08:49Z"
   },
   {
    "id": "wwoz",
@@ -4400,7 +4399,7 @@
      "auto": false
     }
    ],
-   "updated": "2026-12-12T04:46:22Z"
+   "updated": "2026-12-13T05:08:50Z"
   },
   {
    "id": "zombiedog",
@@ -4469,7 +4468,7 @@
      "auto": false
     }
    ],
-   "updated": "2026-12-12T04:46:22Z"
+   "updated": "2026-12-13T05:08:50Z"
   },
   {
    "id": "rrb",
@@ -5244,7 +5243,7 @@
      "auto": false
     }
    ],
-   "updated": "2026-12-12T04:46:27Z"
+   "updated": "2026-12-13T05:08:56Z"
   }
  ]
 }
