@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T04:55:07Z",
+ "generated": "2026-12-16T03:55:48Z",
  "source": "scraper",
  "stations": [
   {
@@ -1157,7 +1157,7 @@
      "auto": false
     }
    ],
-   "updated": "2026-12-15T04:54:56Z"
+   "updated": "2026-12-16T03:55:37Z"
   },
   {
    "id": "rockin247",
@@ -2058,7 +2058,7 @@
      "auto": false
     }
    ],
-   "updated": "2026-12-15T04:54:57Z"
+   "updated": "2026-12-16T03:55:38Z"
   },
   {
    "id": "splinterwood",
@@ -2575,7 +2575,7 @@
      "auto": true
     }
    ],
-   "updated": "2026-12-15T04:55:01Z"
+   "updated": "2026-12-16T03:55:42Z"
   },
   {
    "id": "rockin50s",
@@ -3332,7 +3332,7 @@
      "auto": false
     }
    ],
-   "updated": "2026-12-15T04:55:01Z"
+   "updated": "2026-12-16T03:55:43Z"
   },
   {
    "id": "doowop",
@@ -3507,6 +3507,14 @@
     },
     {
      "dow": 2,
+     "start": "01:00",
+     "end": "03:00",
+     "show": "Darrin's Jukebox Memories",
+     "dj": "",
+     "auto": false
+    },
+    {
+     "dow": 2,
      "start": "03:00",
      "end": "06:00",
      "show": "Evening Wind Down",
@@ -3566,14 +3574,6 @@
      "start": "22:00",
      "end": "01:00",
      "show": "Evening shadows falling",
-     "dj": "",
-     "auto": false
-    },
-    {
-     "dow": 3,
-     "start": "01:00",
-     "end": "03:00",
-     "show": "DJ Brad (A Woppin' Good Time)",
      "dj": "",
      "auto": false
     },
@@ -3858,7 +3858,7 @@
      "auto": false
     }
    ],
-   "updated": "2026-12-15T04:55:01Z"
+   "updated": "2026-12-16T03:55:43Z"
   },
   {
    "id": "wwoz",
@@ -4407,7 +4407,7 @@
      "auto": false
     }
    ],
-   "updated": "2026-12-15T04:55:02Z"
+   "updated": "2026-12-16T03:55:43Z"
   },
   {
    "id": "zombiedog",
@@ -4476,7 +4476,7 @@
      "auto": false
     }
    ],
-   "updated": "2026-12-15T04:55:02Z"
+   "updated": "2026-12-16T03:55:43Z"
   },
   {
    "id": "rrb",
@@ -5251,7 +5251,7 @@
      "auto": false
     }
    ],
-   "updated": "2026-12-15T04:55:07Z"
+   "updated": "2026-12-16T03:55:48Z"
   }
  ]
 }
