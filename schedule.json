@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T03:55:48Z",
+ "generated": "2026-12-17T03:54:35Z",
  "source": "scraper",
  "stations": [
   {
@@ -1157,7 +1157,7 @@
      "auto": false
     }
    ],
-   "updated": "2026-12-16T03:55:37Z"
+   "updated": "2026-12-17T03:54:23Z"
   },
   {
    "id": "rockin247",
@@ -1169,6 +1169,14 @@
     "https://s4.radio.co/s0f3a44a66/listen"
    ],
    "shows": [
+    {
+     "dow": 0,
+     "start": "00:00",
+     "end": "01:00",
+     "show": "Rockin Daddy-O",
+     "dj": "Rockin Daddy-O",
+     "auto": false
+    },
     {
      "dow": 0,
      "start": "01:00",
@@ -1223,6 +1231,14 @@
      "end": "14:00",
      "show": "Dave Mumbles",
      "dj": "Dave Mumbles",
+     "auto": false
+    },
+    {
+     "dow": 0,
+     "start": "14:00",
+     "end": "15:00",
+     "show": "DJ Slim Tim",
+     "dj": "DJ Slim Tim",
      "auto": false
     },
     {
@@ -1579,6 +1595,14 @@
     },
     {
      "dow": 3,
+     "start": "10:00",
+     "end": "11:00",
+     "show": "DJ Slim Tim",
+     "dj": "DJ Slim Tim",
+     "auto": false
+    },
+    {
+     "dow": 3,
      "start": "11:00",
      "end": "12:00",
      "show": "Tanja Trouble",
@@ -1663,6 +1687,14 @@
      "end": "23:00",
      "show": "Drag Strip with Strop",
      "dj": "DJ Strop (London)",
+     "auto": false
+    },
+    {
+     "dow": 4,
+     "start": "01:00",
+     "end": "02:00",
+     "show": "Rockin Daddy-O",
+     "dj": "Rockin Daddy-O",
      "auto": false
     },
     {
@@ -2058,7 +2090,7 @@
      "auto": false
     }
    ],
-   "updated": "2026-12-16T03:55:38Z"
+   "updated": "2026-12-17T03:54:24Z"
   },
   {
    "id": "splinterwood",
@@ -2575,7 +2607,7 @@
      "auto": true
     }
    ],
-   "updated": "2026-12-16T03:55:42Z"
+   "updated": "2026-12-17T03:54:28Z"
   },
   {
    "id": "rockin50s",
@@ -3332,7 +3364,7 @@
      "auto": false
     }
    ],
-   "updated": "2026-12-16T03:55:43Z"
+   "updated": "2026-12-17T03:54:29Z"
   },
   {
    "id": "doowop",
@@ -3579,6 +3611,14 @@
     },
     {
      "dow": 3,
+     "start": "01:00",
+     "end": "03:00",
+     "show": "DJ Brad (A Woppin' Good Time)",
+     "dj": "",
+     "auto": false
+    },
+    {
+     "dow": 3,
      "start": "03:00",
      "end": "06:00",
      "show": "Evening Wind Down",
@@ -3638,14 +3678,6 @@
      "start": "22:00",
      "end": "01:00",
      "show": "Under the streetlight",
-     "dj": "",
-     "auto": false
-    },
-    {
-     "dow": 4,
-     "start": "01:00",
-     "end": "03:00",
-     "show": "The Queen Of Doowop",
      "dj": "",
      "auto": false
     },
@@ -3858,7 +3890,7 @@
      "auto": false
     }
    ],
-   "updated": "2026-12-16T03:55:43Z"
+   "updated": "2026-12-17T03:54:29Z"
   },
   {
    "id": "wwoz",
@@ -4407,7 +4439,7 @@
      "auto": false
     }
    ],
-   "updated": "2026-12-16T03:55:43Z"
+   "updated": "2026-12-17T03:54:29Z"
   },
   {
    "id": "zombiedog",
@@ -4476,7 +4508,7 @@
      "auto": false
     }
    ],
-   "updated": "2026-12-16T03:55:43Z"
+   "updated": "2026-12-17T03:54:29Z"
   },
   {
    "id": "rrb",
@@ -5251,7 +5283,7 @@
      "auto": false
     }
    ],
-   "updated": "2026-12-16T03:55:48Z"
+   "updated": "2026-12-17T03:54:35Z"
   }
  ]
 }
