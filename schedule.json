@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T03:58:25Z",
+ "generated": "2026-12-19T03:53:59Z",
  "source": "scraper",
  "stations": [
   {
@@ -1157,7 +1157,7 @@
      "auto": false
     }
    ],
-   "updated": "2026-12-18T03:58:09Z"
+   "updated": "2026-12-19T03:53:46Z"
   },
   {
    "id": "rockin247",
@@ -2090,7 +2090,7 @@
      "auto": false
     }
    ],
-   "updated": "2026-12-18T03:58:10Z"
+   "updated": "2026-12-19T03:53:47Z"
   },
   {
    "id": "splinterwood",
@@ -2607,7 +2607,7 @@
      "auto": true
     }
    ],
-   "updated": "2026-12-18T03:58:14Z"
+   "updated": "2026-12-19T03:53:52Z"
   },
   {
    "id": "rockin50s",
@@ -2622,8 +2622,40 @@
     {
      "dow": 0,
      "start": "00:00",
+     "end": "07:00",
+     "show": "Replay Live Shows",
+     "dj": "",
+     "auto": false
+    },
+    {
+     "dow": 0,
+     "start": "00:00",
      "end": "08:00",
      "show": "Replay Live Shows",
+     "dj": "",
+     "auto": false
+    },
+    {
+     "dow": 0,
+     "start": "00:00",
+     "end": "08:00",
+     "show": "Replay Live Shows",
+     "dj": "",
+     "auto": false
+    },
+    {
+     "dow": 0,
+     "start": "00:00",
+     "end": "08:00",
+     "show": "Replay Live Shows",
+     "dj": "",
+     "auto": false
+    },
+    {
+     "dow": 0,
+     "start": "07:00",
+     "end": "08:00",
+     "show": "Good Morning All",
      "dj": "",
      "auto": false
     },
@@ -2637,9 +2669,65 @@
     },
     {
      "dow": 0,
+     "start": "08:00",
+     "end": "09:00",
+     "show": "Jazon Hawthorn",
+     "dj": "",
+     "auto": false
+    },
+    {
+     "dow": 0,
+     "start": "08:00",
+     "end": "10:00",
+     "show": "Scotts Rockin Session (Nerina)",
+     "dj": "",
+     "auto": false
+    },
+    {
+     "dow": 0,
+     "start": "08:00",
+     "end": "10:00",
+     "show": "Jazon & Curtis Hawthorn",
+     "dj": "",
+     "auto": false
+    },
+    {
+     "dow": 0,
+     "start": "09:00",
+     "end": "11:00",
+     "show": "Mr. C",
+     "dj": "",
+     "auto": false
+    },
+    {
+     "dow": 0,
      "start": "09:00",
      "end": "12:00",
      "show": "Rockin' with Clive Burnham",
+     "dj": "",
+     "auto": false
+    },
+    {
+     "dow": 0,
+     "start": "10:00",
+     "end": "12:00",
+     "show": "Scotts Rockin Session (Ernie)",
+     "dj": "",
+     "auto": false
+    },
+    {
+     "dow": 0,
+     "start": "10:00",
+     "end": "12:00",
+     "show": "Show",
+     "dj": "",
+     "auto": false
+    },
+    {
+     "dow": 0,
+     "start": "11:00",
+     "end": "13:00",
+     "show": "Bouncing Piet",
      "dj": "",
      "auto": false
     },
@@ -2653,9 +2741,65 @@
     },
     {
      "dow": 0,
+     "start": "12:00",
+     "end": "14:00",
+     "show": "Red Hot & Rockin'",
+     "dj": "",
+     "auto": false
+    },
+    {
+     "dow": 0,
+     "start": "12:00",
+     "end": "14:00",
+     "show": "The Big Bad Wolf",
+     "dj": "",
+     "auto": false
+    },
+    {
+     "dow": 0,
+     "start": "13:00",
+     "end": "15:00",
+     "show": "Little Ann",
+     "dj": "",
+     "auto": false
+    },
+    {
+     "dow": 0,
      "start": "14:00",
      "end": "16:00",
      "show": "Baby Blue Eyes and DJ Gee",
+     "dj": "",
+     "auto": false
+    },
+    {
+     "dow": 0,
+     "start": "14:00",
+     "end": "16:00",
+     "show": "Rockin' Ryan",
+     "dj": "",
+     "auto": false
+    },
+    {
+     "dow": 0,
+     "start": "14:00",
+     "end": "16:00",
+     "show": "Show",
+     "dj": "",
+     "auto": false
+    },
+    {
+     "dow": 0,
+     "start": "15:00",
+     "end": "17:00",
+     "show": "Red Hot & Rockin",
+     "dj": "",
+     "auto": false
+    },
+    {
+     "dow": 0,
+     "start": "16:00",
+     "end": "17:00",
+     "show": "The Saturday Hop Radio Show",
      "dj": "",
      "auto": false
     },
@@ -2669,9 +2813,57 @@
     },
     {
      "dow": 0,
+     "start": "16:00",
+     "end": "18:00",
+     "show": "Show",
+     "dj": "",
+     "auto": false
+    },
+    {
+     "dow": 0,
+     "start": "17:00",
+     "end": "19:00",
+     "show": "Lenny Allum",
+     "dj": "",
+     "auto": false
+    },
+    {
+     "dow": 0,
+     "start": "17:00",
+     "end": "19:00",
+     "show": "Miss Mayhem/Jumpin' Jak",
+     "dj": "",
+     "auto": false
+    },
+    {
+     "dow": 0,
      "start": "18:00",
      "end": "20:00",
      "show": "Steve Hammond",
+     "dj": "",
+     "auto": false
+    },
+    {
+     "dow": 0,
+     "start": "18:00",
+     "end": "20:00",
+     "show": "The Stratman",
+     "dj": "",
+     "auto": false
+    },
+    {
+     "dow": 0,
+     "start": "19:00",
+     "end": "21:00",
+     "show": "Rockin' Roy Rocke",
+     "dj": "",
+     "auto": false
+    },
+    {
+     "dow": 0,
+     "start": "19:00",
+     "end": "23:00",
+     "show": "Show",
      "dj": "",
      "auto": false
     },
@@ -2685,9 +2877,57 @@
     },
     {
      "dow": 0,
+     "start": "20:00",
+     "end": "22:00",
+     "show": "Show",
+     "dj": "",
+     "auto": false
+    },
+    {
+     "dow": 0,
+     "start": "21:00",
+     "end": "23:00",
+     "show": "Bouncing Piet",
+     "dj": "",
+     "auto": false
+    },
+    {
+     "dow": 0,
      "start": "22:00",
      "end": "23:00",
      "show": "The Love Zone",
+     "dj": "",
+     "auto": false
+    },
+    {
+     "dow": 0,
+     "start": "22:00",
+     "end": "23:00",
+     "show": "Show",
+     "dj": "",
+     "auto": false
+    },
+    {
+     "dow": 0,
+     "start": "23:00",
+     "end": "00:00",
+     "show": "Midnight Connection",
+     "dj": "",
+     "auto": false
+    },
+    {
+     "dow": 0,
+     "start": "23:00",
+     "end": "00:00",
+     "show": "Midnight connection",
+     "dj": "",
+     "auto": false
+    },
+    {
+     "dow": 0,
+     "start": "23:00",
+     "end": "00:00",
+     "show": "Midnight Connection",
      "dj": "",
      "auto": false
     },
@@ -3364,8 +3604,7 @@
      "auto": false
     }
    ],
-   "updated": "2026-12-17T03:54:29Z",
-   "error": "only 0 shows parsed (expected 25+)"
+   "updated": "2026-12-19T03:53:52Z"
   },
   {
    "id": "doowop",
@@ -3756,6 +3995,14 @@
     },
     {
      "dow": 5,
+     "start": "01:00",
+     "end": "03:00",
+     "show": "The Rockin' Don Show",
+     "dj": "",
+     "auto": false
+    },
+    {
+     "dow": 5,
      "start": "03:00",
      "end": "06:00",
      "show": "Evening Wind Down",
@@ -3815,14 +4062,6 @@
      "start": "22:00",
      "end": "01:00",
      "show": "Ken Mitchell's Treasure Chest",
-     "dj": "",
-     "auto": false
-    },
-    {
-     "dow": 6,
-     "start": "01:00",
-     "end": "03:00",
-     "show": "Glen Fisher's Doo Wop Revival",
      "dj": "",
      "auto": false
     },
@@ -3891,7 +4130,7 @@
      "auto": false
     }
    ],
-   "updated": "2026-12-18T03:58:19Z"
+   "updated": "2026-12-19T03:53:53Z"
   },
   {
    "id": "wwoz",
@@ -4440,7 +4679,7 @@
      "auto": false
     }
    ],
-   "updated": "2026-12-18T03:58:19Z"
+   "updated": "2026-12-19T03:53:53Z"
   },
   {
    "id": "zombiedog",
@@ -4509,7 +4748,7 @@
      "auto": false
     }
    ],
-   "updated": "2026-12-18T03:58:19Z"
+   "updated": "2026-12-19T03:53:53Z"
   },
   {
    "id": "rrb",
@@ -5284,7 +5523,7 @@
      "auto": false
     }
    ],
-   "updated": "2026-12-18T03:58:25Z"
+   "updated": "2026-12-19T03:53:59Z"
   }
  ]
 }
