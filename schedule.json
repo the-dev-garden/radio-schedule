@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T03:53:59Z",
+ "generated": "2026-12-20T03:54:06Z",
  "source": "scraper",
  "stations": [
   {
@@ -1157,7 +1157,7 @@
      "auto": false
     }
    ],
-   "updated": "2026-12-19T03:53:46Z"
+   "updated": "2026-12-20T03:53:54Z"
   },
   {
    "id": "rockin247",
@@ -2090,7 +2090,7 @@
      "auto": false
     }
    ],
-   "updated": "2026-12-19T03:53:47Z"
+   "updated": "2026-12-20T03:53:56Z"
   },
   {
    "id": "splinterwood",
@@ -2607,7 +2607,7 @@
      "auto": true
     }
    ],
-   "updated": "2026-12-19T03:53:52Z"
+   "updated": "2026-12-20T03:53:59Z"
   },
   {
    "id": "rockin50s",
@@ -3604,7 +3604,7 @@
      "auto": false
     }
    ],
-   "updated": "2026-12-19T03:53:52Z"
+   "updated": "2026-12-20T03:54:00Z"
   },
   {
    "id": "doowop",
@@ -4067,6 +4067,14 @@
     },
     {
      "dow": 6,
+     "start": "01:00",
+     "end": "03:00",
+     "show": "Glen Fisher's Doo Wop Revival",
+     "dj": "",
+     "auto": false
+    },
+    {
+     "dow": 6,
      "start": "03:00",
      "end": "06:00",
      "show": "Evening Wind Down",
@@ -4130,7 +4138,7 @@
      "auto": false
     }
    ],
-   "updated": "2026-12-19T03:53:53Z"
+   "updated": "2026-12-20T03:54:00Z"
   },
   {
    "id": "wwoz",
@@ -4679,7 +4687,7 @@
      "auto": false
     }
    ],
-   "updated": "2026-12-19T03:53:53Z"
+   "updated": "2026-12-20T03:54:00Z"
   },
   {
    "id": "zombiedog",
@@ -4748,7 +4756,7 @@
      "auto": false
     }
    ],
-   "updated": "2026-12-19T03:53:53Z"
+   "updated": "2026-12-20T03:54:00Z"
   },
   {
    "id": "rrb",
@@ -5523,7 +5531,7 @@
      "auto": false
     }
    ],
-   "updated": "2026-12-19T03:53:59Z"
+   "updated": "2026-12-20T03:54:06Z"
   }
  ]
 }
