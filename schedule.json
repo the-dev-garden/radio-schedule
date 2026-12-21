@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T03:54:06Z",
+ "generated": "2026-12-21T04:07:14Z",
  "source": "scraper",
  "stations": [
   {
@@ -1157,7 +1157,7 @@
      "auto": false
     }
    ],
-   "updated": "2026-12-20T03:53:54Z"
+   "updated": "2026-12-21T04:07:03Z"
   },
   {
    "id": "rockin247",
@@ -1169,14 +1169,6 @@
     "https://s4.radio.co/s0f3a44a66/listen"
    ],
    "shows": [
-    {
-     "dow": 0,
-     "start": "00:00",
-     "end": "01:00",
-     "show": "Rockin Daddy-O",
-     "dj": "Rockin Daddy-O",
-     "auto": false
-    },
     {
      "dow": 0,
      "start": "01:00",
@@ -1453,8 +1445,8 @@
      "dow": 2,
      "start": "03:00",
      "end": "04:00",
-     "show": "Jezebel",
-     "dj": "Jezebel",
+     "show": "Tanja Trouble",
+     "dj": "Tanja Trouble",
      "auto": false
     },
     {
@@ -1605,8 +1597,8 @@
      "dow": 3,
      "start": "11:00",
      "end": "12:00",
-     "show": "Tanja Trouble",
-     "dj": "Tanja Trouble",
+     "show": "Fluff On The Needle - Jivin' Jim Dandy",
+     "dj": "Fluff On The Needle - Jivin' Jim Dandy",
      "auto": false
     },
     {
@@ -1773,8 +1765,8 @@
      "dow": 4,
      "start": "19:00",
      "end": "20:00",
-     "show": "Fluff On The Needle - Jivin' Jim Dandy",
-     "dj": "Fluff On The Needle - Jivin' Jim Dandy",
+     "show": "Carries Crazy Party",
+     "dj": "Carries Crazy Party",
      "auto": false
     },
     {
@@ -1901,8 +1893,8 @@
      "dow": 5,
      "start": "17:00",
      "end": "18:00",
-     "show": "Carries Crazy Party",
-     "dj": "Carries Crazy Party",
+     "show": "Jezebel",
+     "dj": "Jezebel",
      "auto": false
     },
     {
@@ -1927,14 +1919,6 @@
      "end": "22:00",
      "show": "Laydee C",
      "dj": "Laydee C",
-     "auto": false
-    },
-    {
-     "dow": 5,
-     "start": "22:00",
-     "end": "23:00",
-     "show": "Rockin Daddy-O",
-     "dj": "Rockin Daddy-O",
      "auto": false
     },
     {
@@ -2090,7 +2074,7 @@
      "auto": false
     }
    ],
-   "updated": "2026-12-20T03:53:56Z"
+   "updated": "2026-12-21T04:07:04Z"
   },
   {
    "id": "splinterwood",
@@ -2607,7 +2591,7 @@
      "auto": true
     }
    ],
-   "updated": "2026-12-20T03:53:59Z"
+   "updated": "2026-12-21T04:07:08Z"
   },
   {
    "id": "rockin50s",
@@ -3604,7 +3588,7 @@
      "auto": false
     }
    ],
-   "updated": "2026-12-20T03:54:00Z"
+   "updated": "2026-12-21T04:07:08Z"
   },
   {
    "id": "doowop",
@@ -3695,22 +3679,6 @@
      "end": "01:00",
      "show": "Vocal Point - a capella",
      "dj": "DJ Lou",
-     "auto": false
-    },
-    {
-     "dow": 1,
-     "start": "01:00",
-     "end": "02:00",
-     "show": "Ned's Sunday Evening Classics",
-     "dj": "",
-     "auto": false
-    },
-    {
-     "dow": 1,
-     "start": "02:00",
-     "end": "04:00",
-     "show": "King Arthur",
-     "dj": "",
      "auto": false
     },
     {
@@ -4138,7 +4106,7 @@
      "auto": false
     }
    ],
-   "updated": "2026-12-20T03:54:00Z"
+   "updated": "2026-12-21T04:07:08Z"
   },
   {
    "id": "wwoz",
@@ -4687,7 +4655,7 @@
      "auto": false
     }
    ],
-   "updated": "2026-12-20T03:54:00Z"
+   "updated": "2026-12-21T04:07:08Z"
   },
   {
    "id": "zombiedog",
@@ -4756,7 +4724,7 @@
      "auto": false
     }
    ],
-   "updated": "2026-12-20T03:54:00Z"
+   "updated": "2026-12-21T04:07:08Z"
   },
   {
    "id": "rrb",
@@ -5531,7 +5499,7 @@
      "auto": false
     }
    ],
-   "updated": "2026-12-20T03:54:06Z"
+   "updated": "2026-12-21T04:07:14Z"
   }
  ]
 }
