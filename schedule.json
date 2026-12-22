@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T04:07:14Z",
+ "generated": "2026-12-22T04:03:59Z",
  "source": "scraper",
  "stations": [
   {
@@ -1157,7 +1157,7 @@
      "auto": false
     }
    ],
-   "updated": "2026-12-21T04:07:03Z"
+   "updated": "2026-12-22T04:03:47Z"
   },
   {
    "id": "rockin247",
@@ -2074,7 +2074,7 @@
      "auto": false
     }
    ],
-   "updated": "2026-12-21T04:07:04Z"
+   "updated": "2026-12-22T04:03:48Z"
   },
   {
    "id": "splinterwood",
@@ -2591,7 +2591,7 @@
      "auto": true
     }
    ],
-   "updated": "2026-12-21T04:07:08Z"
+   "updated": "2026-12-22T04:03:52Z"
   },
   {
    "id": "rockin50s",
@@ -3588,7 +3588,7 @@
      "auto": false
     }
    ],
-   "updated": "2026-12-21T04:07:08Z"
+   "updated": "2026-12-22T04:03:53Z"
   },
   {
    "id": "doowop",
@@ -3683,6 +3683,22 @@
     },
     {
      "dow": 1,
+     "start": "01:00",
+     "end": "02:00",
+     "show": "Ned's Sunday Evening Classics",
+     "dj": "",
+     "auto": false
+    },
+    {
+     "dow": 1,
+     "start": "02:00",
+     "end": "04:00",
+     "show": "King Arthur",
+     "dj": "",
+     "auto": false
+    },
+    {
+     "dow": 1,
      "start": "04:00",
      "end": "06:00",
      "show": "Squire's Night Train Memories - sounds of the cities",
@@ -3742,14 +3758,6 @@
      "start": "22:00",
      "end": "01:00",
      "show": "Under the Streetlight (rebroadcast)",
-     "dj": "",
-     "auto": false
-    },
-    {
-     "dow": 2,
-     "start": "01:00",
-     "end": "03:00",
-     "show": "Darrin's Jukebox Memories",
      "dj": "",
      "auto": false
     },
@@ -4106,7 +4114,7 @@
      "auto": false
     }
    ],
-   "updated": "2026-12-21T04:07:08Z"
+   "updated": "2026-12-22T04:03:53Z"
   },
   {
    "id": "wwoz",
@@ -4655,7 +4663,7 @@
      "auto": false
     }
    ],
-   "updated": "2026-12-21T04:07:08Z"
+   "updated": "2026-12-22T04:03:54Z"
   },
   {
    "id": "zombiedog",
@@ -4724,7 +4732,7 @@
      "auto": false
     }
    ],
-   "updated": "2026-12-21T04:07:08Z"
+   "updated": "2026-12-22T04:03:54Z"
   },
   {
    "id": "rrb",
@@ -5499,7 +5507,7 @@
      "auto": false
     }
    ],
-   "updated": "2026-12-21T04:07:14Z"
+   "updated": "2026-12-22T04:03:59Z"
   }
  ]
 }
