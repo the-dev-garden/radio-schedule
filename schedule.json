@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T04:02:16Z",
+ "generated": "2026-12-24T04:02:38Z",
  "source": "scraper",
  "stations": [
   {
@@ -1157,7 +1157,7 @@
      "auto": false
     }
    ],
-   "updated": "2026-12-23T04:02:05Z"
+   "updated": "2026-12-24T04:02:26Z"
   },
   {
    "id": "rockin247",
@@ -2074,7 +2074,7 @@
      "auto": false
     }
    ],
-   "updated": "2026-12-23T04:02:06Z"
+   "updated": "2026-12-24T04:02:27Z"
   },
   {
    "id": "splinterwood",
@@ -2591,7 +2591,7 @@
      "auto": true
     }
    ],
-   "updated": "2026-12-23T04:02:09Z"
+   "updated": "2026-12-24T04:02:31Z"
   },
   {
    "id": "rockin50s",
@@ -2839,15 +2839,15 @@
      "dow": 0,
      "start": "19:00",
      "end": "21:00",
-     "show": "Rockin' Roy Rocke",
+     "show": "Dynamite Donna and Jim Rockin' Revue",
      "dj": "",
      "auto": false
     },
     {
      "dow": 0,
      "start": "19:00",
-     "end": "23:00",
-     "show": "Show",
+     "end": "21:00",
+     "show": "Rockin' Roy Rocke",
      "dj": "",
      "auto": false
     },
@@ -2864,6 +2864,14 @@
      "start": "20:00",
      "end": "22:00",
      "show": "Show",
+     "dj": "",
+     "auto": false
+    },
+    {
+     "dow": 0,
+     "start": "21:00",
+     "end": "23:00",
+     "show": "Auto DJ with Christmas Tunes",
      "dj": "",
      "auto": false
     },
@@ -3588,7 +3596,7 @@
      "auto": false
     }
    ],
-   "updated": "2026-12-23T04:02:10Z"
+   "updated": "2026-12-24T04:02:32Z"
   },
   {
    "id": "doowop",
@@ -3835,6 +3843,14 @@
     },
     {
      "dow": 3,
+     "start": "01:00",
+     "end": "03:00",
+     "show": "DJ Brad (A Woppin' Good Time)",
+     "dj": "",
+     "auto": false
+    },
+    {
+     "dow": 3,
      "start": "03:00",
      "end": "06:00",
      "show": "Evening Wind Down",
@@ -3894,14 +3910,6 @@
      "start": "22:00",
      "end": "01:00",
      "show": "Under the streetlight",
-     "dj": "",
-     "auto": false
-    },
-    {
-     "dow": 4,
-     "start": "01:00",
-     "end": "03:00",
-     "show": "The Queen Of Doowop",
      "dj": "",
      "auto": false
     },
@@ -4114,7 +4122,7 @@
      "auto": false
     }
    ],
-   "updated": "2026-12-23T04:02:10Z"
+   "updated": "2026-12-24T04:02:32Z"
   },
   {
    "id": "wwoz",
@@ -4663,7 +4671,7 @@
      "auto": false
     }
    ],
-   "updated": "2026-12-23T04:02:10Z"
+   "updated": "2026-12-24T04:02:32Z"
   },
   {
    "id": "zombiedog",
@@ -4732,7 +4740,7 @@
      "auto": false
     }
    ],
-   "updated": "2026-12-23T04:02:10Z"
+   "updated": "2026-12-24T04:02:32Z"
   },
   {
    "id": "rrb",
@@ -5507,7 +5515,7 @@
      "auto": false
     }
    ],
-   "updated": "2026-12-23T04:02:16Z"
+   "updated": "2026-12-24T04:02:38Z"
   }
  ]
 }
