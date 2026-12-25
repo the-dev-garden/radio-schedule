@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T04:02:38Z",
+ "generated": "2026-12-25T04:04:34Z",
  "source": "scraper",
  "stations": [
   {
@@ -1157,7 +1157,7 @@
      "auto": false
     }
    ],
-   "updated": "2026-12-24T04:02:26Z"
+   "updated": "2026-12-25T04:04:18Z"
   },
   {
    "id": "rockin247",
@@ -2074,7 +2074,7 @@
      "auto": false
     }
    ],
-   "updated": "2026-12-24T04:02:27Z"
+   "updated": "2026-12-25T04:04:19Z"
   },
   {
    "id": "splinterwood",
@@ -2591,7 +2591,7 @@
      "auto": true
     }
    ],
-   "updated": "2026-12-24T04:02:31Z"
+   "updated": "2026-12-25T04:04:23Z"
   },
   {
    "id": "rockin50s",
@@ -3596,7 +3596,8 @@
      "auto": false
     }
    ],
-   "updated": "2026-12-24T04:02:32Z"
+   "updated": "2026-12-24T04:02:32Z",
+   "error": "only 0 shows parsed (expected 25+)"
   },
   {
    "id": "doowop",
@@ -3915,6 +3916,14 @@
     },
     {
      "dow": 4,
+     "start": "01:00",
+     "end": "03:00",
+     "show": "The Queen Of Doowop",
+     "dj": "",
+     "auto": false
+    },
+    {
+     "dow": 4,
      "start": "03:00",
      "end": "06:00",
      "show": "Evening Wind Down",
@@ -3974,14 +3983,6 @@
      "start": "22:00",
      "end": "01:00",
      "show": "Mike G (Mike's Wax Trax) rebroadcast",
-     "dj": "",
-     "auto": false
-    },
-    {
-     "dow": 5,
-     "start": "01:00",
-     "end": "03:00",
-     "show": "The Rockin' Don Show",
      "dj": "",
      "auto": false
     },
@@ -4122,7 +4123,7 @@
      "auto": false
     }
    ],
-   "updated": "2026-12-24T04:02:32Z"
+   "updated": "2026-12-25T04:04:28Z"
   },
   {
    "id": "wwoz",
@@ -4671,7 +4672,7 @@
      "auto": false
     }
    ],
-   "updated": "2026-12-24T04:02:32Z"
+   "updated": "2026-12-25T04:04:28Z"
   },
   {
    "id": "zombiedog",
@@ -4740,7 +4741,7 @@
      "auto": false
     }
    ],
-   "updated": "2026-12-24T04:02:32Z"
+   "updated": "2026-12-25T04:04:28Z"
   },
   {
    "id": "rrb",
@@ -5515,7 +5516,7 @@
      "auto": false
     }
    ],
-   "updated": "2026-12-24T04:02:38Z"
+   "updated": "2026-12-25T04:04:34Z"
   }
  ]
 }
