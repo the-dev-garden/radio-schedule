@@ -4,7 +4,7 @@ TAB 'MON': 10 slots
 00:00 – 08:00
 DJ
 Auto DJ
-Non-stop rock'n'roll, no presenter
+Non-stop rock'n'roll, Auto DJ
 On air
 ---
 08:00 – 10:00
@@ -12,18 +12,20 @@ L
 Rock N Roll Heaven
 Leon
 On air
++ Remind
 ---
 10:00 – 12:00
 A
 Fools Paradise
 Adrian
 On air
++ Remind
 
 TAB 'TUE': 9 slots
 00:00 – 08:00
 DJ
 Auto DJ
-Non-stop rock'n'roll, no presenter
+Non-stop rock'n'roll, Auto DJ
 On air
 ---
 08:00 – 10:00
@@ -31,18 +33,20 @@ AB
 Boppin Bats
 Arron Battin
 On air
++ Remind
 ---
 10:00 – 12:00
 PO
 Rockin With Mr Orr
 Paul Orr
 On air
++ Remind
 
 TAB 'WED': 9 slots
 00:00 – 08:00
 DJ
 Auto DJ
-Non-stop rock'n'roll, no presenter
+Non-stop rock'n'roll, Auto DJ
 On air
 ---
 08:00 – 10:00
@@ -50,18 +54,20 @@ BB
 The Master
 Barry Bates
 On air
++ Remind
 ---
 10:00 – 11:00
 WJ
 21st Century Rock N Roll
 Whiskey Jean & Matt
 On air
++ Remind
 
 TAB 'THU': 9 slots
 00:00 – 08:00
 DJ
 Auto DJ
-Non-stop rock'n'roll, no presenter
+Non-stop rock'n'roll, Auto DJ
 On air
 ---
 08:00 – 10:00
@@ -69,18 +75,20 @@ WB
 Finns & Chrome Breakfast Show
 Wayne Brown
 On air
++ Remind
 ---
 10:00 – 12:00
 DN
 Rhythm Revue
 DJ Neil King
 On air
++ Remind
 
 TAB 'FRI': 9 slots
 00:00 – 08:00
 DJ
 Auto DJ
-Non-stop rock'n'roll, no presenter
+Non-stop rock'n'roll, Auto DJ
 On air
 ---
 08:00 – 10:00
@@ -88,18 +96,20 @@ MV
 Friday Breakfast
 Mark V
 On air
++ Remind
 ---
 10:00 – 12:00
 P
 The Rockin Man
 Paul
 On air
++ Remind
 
 TAB 'SAT': 9 slots
 00:00 – 08:30
 DJ
 Auto DJ
-Non-stop rock'n'roll, no presenter
+Non-stop rock'n'roll, Auto DJ
 On air
 ---
 08:30 – 10:00
@@ -107,18 +117,20 @@ PH
 Waking Up The Weekend
 Pete Harden
 On air
++ Remind
 ---
 10:00 – 12:00
 PE
 Blast From The Past
 Paul Egan
 On air
++ Remind
 
 TAB 'SUN': 8 slots
 00:00 – 09:00
 DJ
 Auto DJ
-Non-stop rock'n'roll, no presenter
+Non-stop rock'n'roll, Auto DJ
 On air
 ---
 09:00 – 11:30
@@ -126,9 +138,11 @@ SE
 Sunday Breakfast
 Stuart Everett
 On air
++ Remind
 ---
 11:30 – 14:00
 RE
 Don't Knock The Rock
 Rockin Eddie
 On air
++ Remind
