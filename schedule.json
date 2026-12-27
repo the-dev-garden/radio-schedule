@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T03:58:21Z",
+ "generated": "2026-12-27T10:21:59Z",
  "source": "scraper",
  "stations": [
   {
@@ -1157,7 +1157,7 @@
      "auto": false
     }
    ],
-   "updated": "2026-12-26T03:58:03Z"
+   "updated": "2026-12-27T10:21:41Z"
   },
   {
    "id": "rockin247",
@@ -2074,7 +2074,7 @@
      "auto": false
     }
    ],
-   "updated": "2026-12-26T03:58:04Z"
+   "updated": "2026-12-27T10:21:43Z"
   },
   {
    "id": "splinterwood",
@@ -2591,7 +2591,7 @@
      "auto": true
     }
    ],
-   "updated": "2026-12-26T03:58:10Z"
+   "updated": "2026-12-27T10:21:48Z"
   },
   {
    "id": "rockin50s",
@@ -3612,30 +3612,6 @@
    "shows": [
     {
      "dow": 0,
-     "start": "01:00",
-     "end": "04:00",
-     "show": "Saturday Night Romance",
-     "dj": "",
-     "auto": false
-    },
-    {
-     "dow": 0,
-     "start": "04:00",
-     "end": "05:00",
-     "show": "Lou's Blues & Beyond",
-     "dj": "",
-     "auto": false
-    },
-    {
-     "dow": 0,
-     "start": "06:00",
-     "end": "10:00",
-     "show": "DJ Jerry B (Backseat Memories)",
-     "dj": "",
-     "auto": false
-    },
-    {
-     "dow": 0,
      "start": "10:00",
      "end": "12:00",
      "show": "Morning Wakeup",
@@ -4060,6 +4036,14 @@
     },
     {
      "dow": 6,
+     "start": "01:00",
+     "end": "03:00",
+     "show": "Glen Fisher's Doo Wop Revival",
+     "dj": "",
+     "auto": false
+    },
+    {
+     "dow": 6,
      "start": "03:00",
      "end": "06:00",
      "show": "Evening Wind Down",
@@ -4123,7 +4107,7 @@
      "auto": false
     }
    ],
-   "updated": "2026-12-26T03:58:15Z"
+   "updated": "2026-12-27T10:21:54Z"
   },
   {
    "id": "wwoz",
@@ -4672,7 +4656,7 @@
      "auto": false
     }
    ],
-   "updated": "2026-12-26T03:58:16Z"
+   "updated": "2026-12-27T10:21:54Z"
   },
   {
    "id": "zombiedog",
@@ -4741,7 +4725,7 @@
      "auto": false
     }
    ],
-   "updated": "2026-12-26T03:58:16Z"
+   "updated": "2026-12-27T10:21:54Z"
   },
   {
    "id": "rrb",
@@ -5516,7 +5500,7 @@
      "auto": false
     }
    ],
-   "updated": "2026-12-26T03:58:21Z"
+   "updated": "2026-12-27T10:21:59Z"
   }
  ]
 }
