@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T10:21:59Z",
+ "generated": "2026-12-28T11:36:48Z",
  "source": "scraper",
  "stations": [
   {
@@ -1157,7 +1157,7 @@
      "auto": false
     }
    ],
-   "updated": "2026-12-27T10:21:41Z"
+   "updated": "2026-12-28T11:36:35Z"
   },
   {
    "id": "rockin247",
@@ -1445,8 +1445,8 @@
      "dow": 2,
      "start": "03:00",
      "end": "04:00",
-     "show": "Tanja Trouble",
-     "dj": "Tanja Trouble",
+     "show": "Fluff On The Needle - Jivin' Jim Dandy",
+     "dj": "Fluff On The Needle - Jivin' Jim Dandy",
      "auto": false
     },
     {
@@ -1597,8 +1597,8 @@
      "dow": 3,
      "start": "11:00",
      "end": "12:00",
-     "show": "Fluff On The Needle - Jivin' Jim Dandy",
-     "dj": "Fluff On The Needle - Jivin' Jim Dandy",
+     "show": "Carries Crazy Party",
+     "dj": "Carries Crazy Party",
      "auto": false
     },
     {
@@ -1765,8 +1765,8 @@
      "dow": 4,
      "start": "19:00",
      "end": "20:00",
-     "show": "Carries Crazy Party",
-     "dj": "Carries Crazy Party",
+     "show": "Jezebel",
+     "dj": "Jezebel",
      "auto": false
     },
     {
@@ -1893,8 +1893,8 @@
      "dow": 5,
      "start": "17:00",
      "end": "18:00",
-     "show": "Jezebel",
-     "dj": "Jezebel",
+     "show": "Tanja Trouble",
+     "dj": "Tanja Trouble",
      "auto": false
     },
     {
@@ -2074,7 +2074,7 @@
      "auto": false
     }
    ],
-   "updated": "2026-12-27T10:21:43Z"
+   "updated": "2026-12-28T11:36:36Z"
   },
   {
    "id": "splinterwood",
@@ -2591,7 +2591,7 @@
      "auto": true
     }
    ],
-   "updated": "2026-12-27T10:21:48Z"
+   "updated": "2026-12-28T11:36:41Z"
   },
   {
    "id": "rockin50s",
@@ -2607,14 +2607,6 @@
      "dow": 0,
      "start": "00:00",
      "end": "07:00",
-     "show": "Replay Live Shows",
-     "dj": "",
-     "auto": false
-    },
-    {
-     "dow": 0,
-     "start": "00:00",
-     "end": "08:00",
      "show": "Replay Live Shows",
      "dj": "",
      "auto": false
@@ -2663,14 +2655,6 @@
      "dow": 0,
      "start": "08:00",
      "end": "10:00",
-     "show": "Scotts Rockin Session (Nerina)",
-     "dj": "",
-     "auto": false
-    },
-    {
-     "dow": 0,
-     "start": "08:00",
-     "end": "10:00",
      "show": "Jazon & Curtis Hawthorn",
      "dj": "",
      "auto": false
@@ -2695,15 +2679,7 @@
      "dow": 0,
      "start": "10:00",
      "end": "12:00",
-     "show": "Scotts Rockin Session (Ernie)",
-     "dj": "",
-     "auto": false
-    },
-    {
-     "dow": 0,
-     "start": "10:00",
-     "end": "12:00",
-     "show": "Show",
+     "show": "Mr. P's Rockin' Round-Up",
      "dj": "",
      "auto": false
     },
@@ -2720,14 +2696,6 @@
      "start": "12:00",
      "end": "14:00",
      "show": "Rockin' Ryan",
-     "dj": "",
-     "auto": false
-    },
-    {
-     "dow": 0,
-     "start": "12:00",
-     "end": "14:00",
-     "show": "Red Hot & Rockin'",
      "dj": "",
      "auto": false
     },
@@ -2759,15 +2727,7 @@
      "dow": 0,
      "start": "14:00",
      "end": "16:00",
-     "show": "Rockin' Ryan",
-     "dj": "",
-     "auto": false
-    },
-    {
-     "dow": 0,
-     "start": "14:00",
-     "end": "16:00",
-     "show": "Show",
+     "show": "Will Warren",
      "dj": "",
      "auto": false
     },
@@ -2784,14 +2744,6 @@
      "start": "16:00",
      "end": "17:00",
      "show": "The Saturday Hop Radio Show",
-     "dj": "",
-     "auto": false
-    },
-    {
-     "dow": 0,
-     "start": "16:00",
-     "end": "18:00",
-     "show": "Show",
      "dj": "",
      "auto": false
     },
@@ -2829,14 +2781,6 @@
     },
     {
      "dow": 0,
-     "start": "18:00",
-     "end": "20:00",
-     "show": "The Stratman",
-     "dj": "",
-     "auto": false
-    },
-    {
-     "dow": 0,
      "start": "19:00",
      "end": "21:00",
      "show": "Dynamite Donna and Jim Rockin' Revue",
@@ -2856,14 +2800,6 @@
      "start": "20:00",
      "end": "22:00",
      "show": "Jive After Five with David Privett",
-     "dj": "",
-     "auto": false
-    },
-    {
-     "dow": 0,
-     "start": "20:00",
-     "end": "22:00",
-     "show": "Show",
      "dj": "",
      "auto": false
     },
@@ -2893,25 +2829,9 @@
     },
     {
      "dow": 0,
-     "start": "22:00",
-     "end": "23:00",
-     "show": "Show",
-     "dj": "",
-     "auto": false
-    },
-    {
-     "dow": 0,
      "start": "23:00",
      "end": "00:00",
      "show": "Midnight Connection",
-     "dj": "",
-     "auto": false
-    },
-    {
-     "dow": 0,
-     "start": "23:00",
-     "end": "00:00",
-     "show": "Midnight connection",
      "dj": "",
      "auto": false
     },
@@ -3596,8 +3516,7 @@
      "auto": false
     }
    ],
-   "updated": "2026-12-24T04:02:32Z",
-   "error": "only 0 shows parsed (expected 25+)"
+   "updated": "2026-12-28T11:36:42Z"
   },
   {
    "id": "doowop",
@@ -3610,6 +3529,30 @@
     "http://66.59.109.208:8000/;stream.mp3?sid=2"
    ],
    "shows": [
+    {
+     "dow": 0,
+     "start": "01:00",
+     "end": "04:00",
+     "show": "Saturday Night Romance",
+     "dj": "",
+     "auto": false
+    },
+    {
+     "dow": 0,
+     "start": "04:00",
+     "end": "05:00",
+     "show": "Lou's Blues & Beyond",
+     "dj": "",
+     "auto": false
+    },
+    {
+     "dow": 0,
+     "start": "06:00",
+     "end": "10:00",
+     "show": "DJ Jerry B (Backseat Memories)",
+     "dj": "",
+     "auto": false
+    },
     {
      "dow": 0,
      "start": "10:00",
@@ -3664,38 +3607,6 @@
      "end": "01:00",
      "show": "Vocal Point - a capella",
      "dj": "DJ Lou",
-     "auto": false
-    },
-    {
-     "dow": 1,
-     "start": "01:00",
-     "end": "02:00",
-     "show": "Ned's Sunday Evening Classics",
-     "dj": "",
-     "auto": false
-    },
-    {
-     "dow": 1,
-     "start": "02:00",
-     "end": "04:00",
-     "show": "King Arthur",
-     "dj": "",
-     "auto": false
-    },
-    {
-     "dow": 1,
-     "start": "04:00",
-     "end": "06:00",
-     "show": "Squire's Night Train Memories - sounds of the cities",
-     "dj": "",
-     "auto": false
-    },
-    {
-     "dow": 1,
-     "start": "06:00",
-     "end": "11:00",
-     "show": "DJ Jerry B (Backseat Memories)",
-     "dj": "",
      "auto": false
     },
     {
@@ -4107,7 +4018,7 @@
      "auto": false
     }
    ],
-   "updated": "2026-12-27T10:21:54Z"
+   "updated": "2026-12-28T11:36:42Z"
   },
   {
    "id": "wwoz",
@@ -4656,7 +4567,7 @@
      "auto": false
     }
    ],
-   "updated": "2026-12-27T10:21:54Z"
+   "updated": "2026-12-28T11:36:42Z"
   },
   {
    "id": "zombiedog",
@@ -4725,7 +4636,7 @@
      "auto": false
     }
    ],
-   "updated": "2026-12-27T10:21:54Z"
+   "updated": "2026-12-28T11:36:42Z"
   },
   {
    "id": "rrb",
@@ -5500,7 +5411,7 @@
      "auto": false
     }
    ],
-   "updated": "2026-12-27T10:21:59Z"
+   "updated": "2026-12-28T11:36:48Z"
   }
  ]
 }
