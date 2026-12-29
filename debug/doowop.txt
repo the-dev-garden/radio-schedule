@@ -1,13 +1,4 @@
 Events read from Tockify (UTC), first 7 days:
-Mon 21 Dec 11:00 -> 13:00  Morning Wakeup
-Mon 21 Dec 13:00 -> 15:00  Morning Wakeup
-Mon 21 Dec 15:00 -> 17:00  King Arthur (Crown Sounds)
-Mon 21 Dec 17:00 -> 19:00  Lunch Date with Joni-O
-Mon 21 Dec 19:00 -> 22:00  Afternoon dance party
-Mon 21 Dec 22:00 -> 01:00  Under the Streetlight (rebroadcast)
-Tue 22 Dec 01:00 -> 03:00  Darrin's Jukebox Memories
-Tue 22 Dec 03:00 -> 06:00  Evening Wind Down
-Tue 22 Dec 06:00 -> 11:00  DJ Jerry B (Backseat Memories)
 Tue 22 Dec 11:00 -> 13:00  Morning wakeup
 Tue 22 Dec 13:00 -> 15:00  Mama Lee - Jump & Jive
 Tue 22 Dec 15:00 -> 17:00  King Arthur (Crown Sounds)
@@ -59,3 +50,12 @@ Sun 27 Dec 14:00 -> 16:00  Mama Lee (Jump & Jive)
 Sun 27 Dec 16:00 -> 18:00  Pete R's Brooklyn Sock Hop
 Sun 27 Dec 18:00 -> 21:00  Arlene's Rockin' Kitchen (replay)
 Sun 27 Dec 21:00 -> 23:00  CDR Greg's Golden Age of RnR
+Sun 27 Dec 23:00 -> 01:00  Vocal Point - a capella with DJ Lou
+Mon 28 Dec 01:00 -> 02:00  Ned's Sunday Evening Classics
+Mon 28 Dec 02:00 -> 04:00  King Arthur
+Mon 28 Dec 04:00 -> 06:00  Squire's Night Train Memories - sounds of the cities
+Mon 28 Dec 06:00 -> 11:00  DJ Jerry B (Backseat Memories)
+Mon 28 Dec 11:00 -> 13:00  Morning Wakeup
+Mon 28 Dec 13:00 -> 15:00  Morning Wakeup
+Mon 28 Dec 15:00 -> 17:00  King Arthur (Crown Sounds)
+Mon 28 Dec 17:00 -> 19:00  Lunch Date with Joni-O

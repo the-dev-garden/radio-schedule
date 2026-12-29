@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T11:36:48Z",
+ "generated": "2026-12-29T11:03:31Z",
  "source": "scraper",
  "stations": [
   {
@@ -1157,7 +1157,7 @@
      "auto": false
     }
    ],
-   "updated": "2026-12-28T11:36:35Z"
+   "updated": "2026-12-29T11:03:20Z"
   },
   {
    "id": "rockin247",
@@ -2074,7 +2074,7 @@
      "auto": false
     }
    ],
-   "updated": "2026-12-28T11:36:36Z"
+   "updated": "2026-12-29T11:03:20Z"
   },
   {
    "id": "splinterwood",
@@ -2591,7 +2591,7 @@
      "auto": true
     }
    ],
-   "updated": "2026-12-28T11:36:41Z"
+   "updated": "2026-12-29T11:03:25Z"
   },
   {
    "id": "rockin50s",
@@ -3516,7 +3516,7 @@
      "auto": false
     }
    ],
-   "updated": "2026-12-28T11:36:42Z"
+   "updated": "2026-12-29T11:03:26Z"
   },
   {
    "id": "doowop",
@@ -3611,6 +3611,38 @@
     },
     {
      "dow": 1,
+     "start": "01:00",
+     "end": "02:00",
+     "show": "Ned's Sunday Evening Classics",
+     "dj": "",
+     "auto": false
+    },
+    {
+     "dow": 1,
+     "start": "02:00",
+     "end": "04:00",
+     "show": "King Arthur",
+     "dj": "",
+     "auto": false
+    },
+    {
+     "dow": 1,
+     "start": "04:00",
+     "end": "06:00",
+     "show": "Squire's Night Train Memories - sounds of the cities",
+     "dj": "",
+     "auto": false
+    },
+    {
+     "dow": 1,
+     "start": "06:00",
+     "end": "11:00",
+     "show": "DJ Jerry B (Backseat Memories)",
+     "dj": "",
+     "auto": false
+    },
+    {
+     "dow": 1,
      "start": "11:00",
      "end": "13:00",
      "show": "Morning Wakeup",
@@ -3654,30 +3686,6 @@
      "start": "22:00",
      "end": "01:00",
      "show": "Under the Streetlight (rebroadcast)",
-     "dj": "",
-     "auto": false
-    },
-    {
-     "dow": 2,
-     "start": "01:00",
-     "end": "03:00",
-     "show": "Darrin's Jukebox Memories",
-     "dj": "",
-     "auto": false
-    },
-    {
-     "dow": 2,
-     "start": "03:00",
-     "end": "06:00",
-     "show": "Evening Wind Down",
-     "dj": "",
-     "auto": false
-    },
-    {
-     "dow": 2,
-     "start": "06:00",
-     "end": "11:00",
-     "show": "DJ Jerry B (Backseat Memories)",
      "dj": "",
      "auto": false
     },
@@ -4018,7 +4026,7 @@
      "auto": false
     }
    ],
-   "updated": "2026-12-28T11:36:42Z"
+   "updated": "2026-12-29T11:03:26Z"
   },
   {
    "id": "wwoz",
@@ -4567,7 +4575,7 @@
      "auto": false
     }
    ],
-   "updated": "2026-12-28T11:36:42Z"
+   "updated": "2026-12-29T11:03:26Z"
   },
   {
    "id": "zombiedog",
@@ -4636,7 +4644,7 @@
      "auto": false
     }
    ],
-   "updated": "2026-12-28T11:36:42Z"
+   "updated": "2026-12-29T11:03:26Z"
   },
   {
    "id": "rrb",
@@ -5411,7 +5419,7 @@
      "auto": false
     }
    ],
-   "updated": "2026-12-28T11:36:48Z"
+   "updated": "2026-12-29T11:03:31Z"
   }
  ]
 }
