@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T11:03:31Z",
+ "generated": "2026-12-30T10:49:09Z",
  "source": "scraper",
  "stations": [
   {
@@ -1157,7 +1157,7 @@
      "auto": false
     }
    ],
-   "updated": "2026-12-29T11:03:20Z"
+   "updated": "2026-12-30T10:48:58Z"
   },
   {
    "id": "rockin247",
@@ -2074,7 +2074,7 @@
      "auto": false
     }
    ],
-   "updated": "2026-12-29T11:03:20Z"
+   "updated": "2026-12-30T10:48:58Z"
   },
   {
    "id": "splinterwood",
@@ -2591,7 +2591,7 @@
      "auto": true
     }
    ],
-   "updated": "2026-12-29T11:03:25Z"
+   "updated": "2026-12-30T10:49:03Z"
   },
   {
    "id": "rockin50s",
@@ -2606,32 +2606,8 @@
     {
      "dow": 0,
      "start": "00:00",
-     "end": "07:00",
-     "show": "Replay Live Shows",
-     "dj": "",
-     "auto": false
-    },
-    {
-     "dow": 0,
-     "start": "00:00",
      "end": "08:00",
      "show": "Replay Live Shows",
-     "dj": "",
-     "auto": false
-    },
-    {
-     "dow": 0,
-     "start": "00:00",
-     "end": "08:00",
-     "show": "Replay Live Shows",
-     "dj": "",
-     "auto": false
-    },
-    {
-     "dow": 0,
-     "start": "07:00",
-     "end": "08:00",
-     "show": "Good Morning All",
      "dj": "",
      "auto": false
     },
@@ -2640,30 +2616,6 @@
      "start": "08:00",
      "end": "09:00",
      "show": "Good Morning All",
-     "dj": "",
-     "auto": false
-    },
-    {
-     "dow": 0,
-     "start": "08:00",
-     "end": "09:00",
-     "show": "Jazon Hawthorn",
-     "dj": "",
-     "auto": false
-    },
-    {
-     "dow": 0,
-     "start": "08:00",
-     "end": "10:00",
-     "show": "Jazon & Curtis Hawthorn",
-     "dj": "",
-     "auto": false
-    },
-    {
-     "dow": 0,
-     "start": "09:00",
-     "end": "11:00",
-     "show": "Mr. C",
      "dj": "",
      "auto": false
     },
@@ -2677,41 +2629,9 @@
     },
     {
      "dow": 0,
-     "start": "10:00",
-     "end": "12:00",
-     "show": "Mr. P's Rockin' Round-Up",
-     "dj": "",
-     "auto": false
-    },
-    {
-     "dow": 0,
-     "start": "11:00",
-     "end": "13:00",
-     "show": "Bouncing Piet",
-     "dj": "",
-     "auto": false
-    },
-    {
-     "dow": 0,
      "start": "12:00",
      "end": "14:00",
      "show": "Rockin' Ryan",
-     "dj": "",
-     "auto": false
-    },
-    {
-     "dow": 0,
-     "start": "12:00",
-     "end": "14:00",
-     "show": "The Big Bad Wolf",
-     "dj": "",
-     "auto": false
-    },
-    {
-     "dow": 0,
-     "start": "13:00",
-     "end": "15:00",
-     "show": "Little Ann",
      "dj": "",
      "auto": false
     },
@@ -2725,49 +2645,9 @@
     },
     {
      "dow": 0,
-     "start": "14:00",
-     "end": "16:00",
-     "show": "Will Warren",
-     "dj": "",
-     "auto": false
-    },
-    {
-     "dow": 0,
-     "start": "15:00",
-     "end": "17:00",
-     "show": "Red Hot & Rockin",
-     "dj": "",
-     "auto": false
-    },
-    {
-     "dow": 0,
-     "start": "16:00",
-     "end": "17:00",
-     "show": "The Saturday Hop Radio Show",
-     "dj": "",
-     "auto": false
-    },
-    {
-     "dow": 0,
      "start": "16:00",
      "end": "18:00",
      "show": "Show",
-     "dj": "",
-     "auto": false
-    },
-    {
-     "dow": 0,
-     "start": "17:00",
-     "end": "19:00",
-     "show": "Lenny Allum",
-     "dj": "",
-     "auto": false
-    },
-    {
-     "dow": 0,
-     "start": "17:00",
-     "end": "19:00",
-     "show": "Miss Mayhem/Jumpin' Jak",
      "dj": "",
      "auto": false
     },
@@ -2781,22 +2661,6 @@
     },
     {
      "dow": 0,
-     "start": "19:00",
-     "end": "21:00",
-     "show": "Dynamite Donna and Jim Rockin' Revue",
-     "dj": "",
-     "auto": false
-    },
-    {
-     "dow": 0,
-     "start": "19:00",
-     "end": "21:00",
-     "show": "Rockin' Roy Rocke",
-     "dj": "",
-     "auto": false
-    },
-    {
-     "dow": 0,
      "start": "20:00",
      "end": "22:00",
      "show": "Jive After Five with David Privett",
@@ -2805,41 +2669,9 @@
     },
     {
      "dow": 0,
-     "start": "21:00",
-     "end": "23:00",
-     "show": "Auto DJ with Christmas Tunes",
-     "dj": "",
-     "auto": false
-    },
-    {
-     "dow": 0,
-     "start": "21:00",
-     "end": "23:00",
-     "show": "Bouncing Piet",
-     "dj": "",
-     "auto": false
-    },
-    {
-     "dow": 0,
      "start": "22:00",
      "end": "23:00",
      "show": "The Love Zone",
-     "dj": "",
-     "auto": false
-    },
-    {
-     "dow": 0,
-     "start": "23:00",
-     "end": "00:00",
-     "show": "Midnight Connection",
-     "dj": "",
-     "auto": false
-    },
-    {
-     "dow": 0,
-     "start": "23:00",
-     "end": "00:00",
-     "show": "Midnight Connection",
      "dj": "",
      "auto": false
     },
@@ -3191,7 +3023,7 @@
      "dow": 3,
      "start": "22:00",
      "end": "23:00",
-     "show": "PM Midnight Connection",
+     "show": "Midnight Connection",
      "dj": "",
      "auto": false
     },
@@ -3295,7 +3127,7 @@
      "dow": 4,
      "start": "18:00",
      "end": "20:00",
-     "show": "The StratMan",
+     "show": "Mad Dog and/or Jumpin' Jak",
      "dj": "",
      "auto": false
     },
@@ -3415,7 +3247,7 @@
      "dow": 5,
      "start": "21:00",
      "end": "23:00",
-     "show": "Phil Moggy",
+     "show": "Rockin' Ryan",
      "dj": "",
      "auto": false
     },
@@ -3516,7 +3348,7 @@
      "auto": false
     }
    ],
-   "updated": "2026-12-29T11:03:26Z"
+   "updated": "2026-12-30T10:49:03Z"
   },
   {
    "id": "doowop",
@@ -3691,6 +3523,30 @@
     },
     {
      "dow": 2,
+     "start": "01:00",
+     "end": "03:00",
+     "show": "Darrin's Jukebox Memories",
+     "dj": "",
+     "auto": false
+    },
+    {
+     "dow": 2,
+     "start": "03:00",
+     "end": "06:00",
+     "show": "Evening Wind Down",
+     "dj": "",
+     "auto": false
+    },
+    {
+     "dow": 2,
+     "start": "06:00",
+     "end": "11:00",
+     "show": "DJ Jerry B (Backseat Memories)",
+     "dj": "",
+     "auto": false
+    },
+    {
+     "dow": 2,
      "start": "11:00",
      "end": "13:00",
      "show": "Morning wakeup",
@@ -3734,22 +3590,6 @@
      "start": "22:00",
      "end": "01:00",
      "show": "Evening shadows falling",
-     "dj": "",
-     "auto": false
-    },
-    {
-     "dow": 3,
-     "start": "01:00",
-     "end": "03:00",
-     "show": "DJ Brad (A Woppin' Good Time)",
-     "dj": "",
-     "auto": false
-    },
-    {
-     "dow": 3,
-     "start": "03:00",
-     "end": "06:00",
-     "show": "Evening Wind Down",
      "dj": "",
      "auto": false
     },
@@ -4026,7 +3866,7 @@
      "auto": false
     }
    ],
-   "updated": "2026-12-29T11:03:26Z"
+   "updated": "2026-12-30T10:49:04Z"
   },
   {
    "id": "wwoz",
@@ -4575,7 +4415,7 @@
      "auto": false
     }
    ],
-   "updated": "2026-12-29T11:03:26Z"
+   "updated": "2026-12-30T10:49:04Z"
   },
   {
    "id": "zombiedog",
@@ -4644,7 +4484,7 @@
      "auto": false
     }
    ],
-   "updated": "2026-12-29T11:03:26Z"
+   "updated": "2026-12-30T10:49:04Z"
   },
   {
    "id": "rrb",
@@ -5419,7 +5259,7 @@
      "auto": false
     }
    ],
-   "updated": "2026-12-29T11:03:31Z"
+   "updated": "2026-12-30T10:49:09Z"
   }
  ]
 }
