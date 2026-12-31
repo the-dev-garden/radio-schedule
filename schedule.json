@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T10:49:09Z",
+ "generated": "2026-12-31T11:00:25Z",
  "source": "scraper",
  "stations": [
   {
@@ -1157,7 +1157,7 @@
      "auto": false
     }
    ],
-   "updated": "2026-12-30T10:48:58Z"
+   "updated": "2026-12-31T11:00:12Z"
   },
   {
    "id": "rockin247",
@@ -2074,7 +2074,7 @@
      "auto": false
     }
    ],
-   "updated": "2026-12-30T10:48:58Z"
+   "updated": "2026-12-31T11:00:13Z"
   },
   {
    "id": "splinterwood",
@@ -2591,7 +2591,7 @@
      "auto": true
     }
    ],
-   "updated": "2026-12-30T10:49:03Z"
+   "updated": "2026-12-31T11:00:19Z"
   },
   {
    "id": "rockin50s",
@@ -3348,7 +3348,7 @@
      "auto": false
     }
    ],
-   "updated": "2026-12-30T10:49:03Z"
+   "updated": "2026-12-31T11:00:19Z"
   },
   {
    "id": "doowop",
@@ -3595,6 +3595,22 @@
     },
     {
      "dow": 3,
+     "start": "01:00",
+     "end": "03:00",
+     "show": "DJ Brad (A Woppin' Good Time)",
+     "dj": "",
+     "auto": false
+    },
+    {
+     "dow": 3,
+     "start": "03:00",
+     "end": "06:00",
+     "show": "Evening Wind Down",
+     "dj": "",
+     "auto": false
+    },
+    {
+     "dow": 3,
      "start": "06:00",
      "end": "11:00",
      "show": "DJ Jerry B (Backseat Memories)",
@@ -3646,30 +3662,6 @@
      "start": "22:00",
      "end": "01:00",
      "show": "Under the streetlight",
-     "dj": "",
-     "auto": false
-    },
-    {
-     "dow": 4,
-     "start": "01:00",
-     "end": "03:00",
-     "show": "The Queen Of Doowop",
-     "dj": "",
-     "auto": false
-    },
-    {
-     "dow": 4,
-     "start": "03:00",
-     "end": "06:00",
-     "show": "Evening Wind Down",
-     "dj": "",
-     "auto": false
-    },
-    {
-     "dow": 4,
-     "start": "06:00",
-     "end": "11:00",
-     "show": "DJ Jerry B (Backseat Memories)",
      "dj": "",
      "auto": false
     },
@@ -3866,7 +3858,7 @@
      "auto": false
     }
    ],
-   "updated": "2026-12-30T10:49:04Z"
+   "updated": "2026-12-31T11:00:20Z"
   },
   {
    "id": "wwoz",
@@ -4415,7 +4407,7 @@
      "auto": false
     }
    ],
-   "updated": "2026-12-30T10:49:04Z"
+   "updated": "2026-12-31T11:00:20Z"
   },
   {
    "id": "zombiedog",
@@ -4484,7 +4476,7 @@
      "auto": false
     }
    ],
-   "updated": "2026-12-30T10:49:04Z"
+   "updated": "2026-12-31T11:00:20Z"
   },
   {
    "id": "rrb",
@@ -5259,7 +5251,7 @@
      "auto": false
     }
    ],
-   "updated": "2026-12-30T10:49:09Z"
+   "updated": "2026-12-31T11:00:25Z"
   }
  ]
 }
