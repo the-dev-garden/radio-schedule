@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T11:00:25Z",
+ "generated": "2027-01-01T11:10:18Z",
  "source": "scraper",
  "stations": [
   {
@@ -1157,7 +1157,7 @@
      "auto": false
     }
    ],
-   "updated": "2026-12-31T11:00:12Z"
+   "updated": "2027-01-01T11:10:06Z"
   },
   {
    "id": "rockin247",
@@ -2074,7 +2074,7 @@
      "auto": false
     }
    ],
-   "updated": "2026-12-31T11:00:13Z"
+   "updated": "2027-01-01T11:10:07Z"
   },
   {
    "id": "splinterwood",
@@ -2394,8 +2394,8 @@
      "dow": 4,
      "start": "10:00",
      "end": "12:00",
-     "show": "Rhythm Revue",
-     "dj": "DJ Neil King",
+     "show": "Rock n Roll",
+     "dj": "Barry Bates",
      "auto": false
     },
     {
@@ -2591,7 +2591,7 @@
      "auto": true
     }
    ],
-   "updated": "2026-12-31T11:00:19Z"
+   "updated": "2027-01-01T11:10:12Z"
   },
   {
    "id": "rockin50s",
@@ -3348,7 +3348,7 @@
      "auto": false
     }
    ],
-   "updated": "2026-12-31T11:00:19Z"
+   "updated": "2027-01-01T11:10:12Z"
   },
   {
    "id": "doowop",
@@ -3667,6 +3667,30 @@
     },
     {
      "dow": 4,
+     "start": "01:00",
+     "end": "03:00",
+     "show": "The Queen Of Doowop",
+     "dj": "",
+     "auto": false
+    },
+    {
+     "dow": 4,
+     "start": "03:00",
+     "end": "06:00",
+     "show": "Evening Wind Down",
+     "dj": "",
+     "auto": false
+    },
+    {
+     "dow": 4,
+     "start": "06:00",
+     "end": "11:00",
+     "show": "DJ Jerry B (Backseat Memories)",
+     "dj": "",
+     "auto": false
+    },
+    {
+     "dow": 4,
      "start": "11:00",
      "end": "13:00",
      "show": "Morning Wakeup",
@@ -3710,30 +3734,6 @@
      "start": "22:00",
      "end": "01:00",
      "show": "Mike G (Mike's Wax Trax) rebroadcast",
-     "dj": "",
-     "auto": false
-    },
-    {
-     "dow": 5,
-     "start": "01:00",
-     "end": "03:00",
-     "show": "The Rockin' Don Show",
-     "dj": "",
-     "auto": false
-    },
-    {
-     "dow": 5,
-     "start": "03:00",
-     "end": "06:00",
-     "show": "Evening Wind Down",
-     "dj": "",
-     "auto": false
-    },
-    {
-     "dow": 5,
-     "start": "06:00",
-     "end": "11:00",
-     "show": "DJ Jerry B (Backseat Memories)",
      "dj": "",
      "auto": false
     },
@@ -3858,7 +3858,7 @@
      "auto": false
     }
    ],
-   "updated": "2026-12-31T11:00:20Z"
+   "updated": "2027-01-01T11:10:13Z"
   },
   {
    "id": "wwoz",
@@ -4407,7 +4407,7 @@
      "auto": false
     }
    ],
-   "updated": "2026-12-31T11:00:20Z"
+   "updated": "2027-01-01T11:10:13Z"
   },
   {
    "id": "zombiedog",
@@ -4476,7 +4476,7 @@
      "auto": false
     }
    ],
-   "updated": "2026-12-31T11:00:20Z"
+   "updated": "2027-01-01T11:10:13Z"
   },
   {
    "id": "rrb",
@@ -5251,7 +5251,7 @@
      "auto": false
     }
    ],
-   "updated": "2026-12-31T11:00:25Z"
+   "updated": "2027-01-01T11:10:18Z"
   }
  ]
 }
