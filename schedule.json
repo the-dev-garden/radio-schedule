@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T11:10:18Z",
+ "generated": "2027-01-02T10:27:34Z",
  "source": "scraper",
  "stations": [
   {
@@ -1157,7 +1157,7 @@
      "auto": false
     }
    ],
-   "updated": "2027-01-01T11:10:06Z"
+   "updated": "2027-01-02T10:27:20Z"
   },
   {
    "id": "rockin247",
@@ -2074,7 +2074,7 @@
      "auto": false
     }
    ],
-   "updated": "2027-01-01T11:10:07Z"
+   "updated": "2027-01-02T10:27:22Z"
   },
   {
    "id": "splinterwood",
@@ -2146,158 +2146,6 @@
      "dow": 0,
      "start": "22:00",
      "end": "00:00",
-     "show": "Sunday Slowdown",
-     "dj": "KG",
-     "auto": false
-    },
-    {
-     "dow": 1,
-     "start": "00:00",
-     "end": "08:00",
-     "show": "Auto DJ",
-     "dj": "Auto DJ",
-     "auto": true
-    },
-    {
-     "dow": 1,
-     "start": "08:00",
-     "end": "10:00",
-     "show": "Rock N Roll Heaven",
-     "dj": "Leon",
-     "auto": false
-    },
-    {
-     "dow": 1,
-     "start": "10:00",
-     "end": "12:00",
-     "show": "Fools Paradise",
-     "dj": "Adrian",
-     "auto": false
-    },
-    {
-     "dow": 1,
-     "start": "12:00",
-     "end": "14:00",
-     "show": "Midday Mix up",
-     "dj": "Whiskey Jean",
-     "auto": false
-    },
-    {
-     "dow": 1,
-     "start": "14:00",
-     "end": "16:00",
-     "show": "Mr D",
-     "dj": "Dynamite Dave",
-     "auto": false
-    },
-    {
-     "dow": 1,
-     "start": "16:00",
-     "end": "18:00",
-     "show": "Rockin Sessions",
-     "dj": "Little Dave",
-     "auto": false
-    },
-    {
-     "dow": 1,
-     "start": "18:00",
-     "end": "19:00",
-     "show": "Sixty Minute Man",
-     "dj": "Big Paul",
-     "auto": false
-    },
-    {
-     "dow": 1,
-     "start": "19:00",
-     "end": "20:30",
-     "show": "Jacky Plantaz",
-     "dj": "Jacky Plantaz",
-     "auto": false
-    },
-    {
-     "dow": 1,
-     "start": "20:30",
-     "end": "22:00",
-     "show": "Mr Big Feet",
-     "dj": "Ross",
-     "auto": false
-    },
-    {
-     "dow": 1,
-     "start": "22:00",
-     "end": "00:00",
-     "show": "Auto DJ",
-     "dj": "Auto DJ",
-     "auto": true
-    },
-    {
-     "dow": 2,
-     "start": "00:00",
-     "end": "08:00",
-     "show": "Auto DJ",
-     "dj": "Auto DJ",
-     "auto": true
-    },
-    {
-     "dow": 2,
-     "start": "08:00",
-     "end": "10:00",
-     "show": "Boppin Bats",
-     "dj": "Arron Battin",
-     "auto": false
-    },
-    {
-     "dow": 2,
-     "start": "10:00",
-     "end": "12:00",
-     "show": "Rockin With Mr Orr",
-     "dj": "Paul Orr",
-     "auto": false
-    },
-    {
-     "dow": 2,
-     "start": "12:00",
-     "end": "14:00",
-     "show": "Rockin PeeWee",
-     "dj": "+ Remind",
-     "auto": false
-    },
-    {
-     "dow": 2,
-     "start": "14:00",
-     "end": "16:00",
-     "show": "The Master",
-     "dj": "Barry Bates",
-     "auto": false
-    },
-    {
-     "dow": 2,
-     "start": "16:00",
-     "end": "18:00",
-     "show": "Big Bald Bopper",
-     "dj": "Dave Hook",
-     "auto": false
-    },
-    {
-     "dow": 2,
-     "start": "18:00",
-     "end": "20:00",
-     "show": "Noddy",
-     "dj": "Noddy",
-     "auto": false
-    },
-    {
-     "dow": 2,
-     "start": "20:00",
-     "end": "22:00",
-     "show": "Rockin Man",
-     "dj": "Paul Squires",
-     "auto": false
-    },
-    {
-     "dow": 2,
-     "start": "22:00",
-     "end": "00:00",
      "show": "Auto DJ",
      "dj": "Auto DJ",
      "auto": true
@@ -2305,22 +2153,14 @@
     {
      "dow": 3,
      "start": "00:00",
-     "end": "08:00",
+     "end": "09:00",
      "show": "Auto DJ",
      "dj": "Auto DJ",
      "auto": true
     },
     {
      "dow": 3,
-     "start": "08:00",
-     "end": "10:00",
-     "show": "The Master",
-     "dj": "Barry Bates",
-     "auto": false
-    },
-    {
-     "dow": 3,
-     "start": "10:00",
+     "start": "09:00",
      "end": "11:00",
      "show": "21st Century Rock N Roll",
      "dj": "Whiskey Jean & Matt",
@@ -2346,8 +2186,8 @@
      "dow": 3,
      "start": "16:00",
      "end": "18:00",
-     "show": "Mr D",
-     "dj": "Dynamite Dave",
+     "show": "Barry \"The Master\" Bates",
+     "dj": "Barry Bates",
      "auto": false
     },
     {
@@ -2377,18 +2217,10 @@
     {
      "dow": 4,
      "start": "00:00",
-     "end": "08:00",
+     "end": "10:00",
      "show": "Auto DJ",
      "dj": "Auto DJ",
      "auto": true
-    },
-    {
-     "dow": 4,
-     "start": "08:00",
-     "end": "10:00",
-     "show": "Finns & Chrome Breakfast Show",
-     "dj": "Wayne Brown",
-     "auto": false
     },
     {
      "dow": 4,
@@ -2401,18 +2233,10 @@
     {
      "dow": 4,
      "start": "12:00",
-     "end": "14:00",
-     "show": "Jukebox Party",
-     "dj": "Mike Bollea",
-     "auto": false
-    },
-    {
-     "dow": 4,
-     "start": "14:00",
      "end": "16:00",
-     "show": "The Master",
-     "dj": "Barry Bates",
-     "auto": false
+     "show": "Auto DJ",
+     "dj": "Auto DJ",
+     "auto": true
     },
     {
      "dow": 4,
@@ -2474,9 +2298,9 @@
      "dow": 5,
      "start": "12:00",
      "end": "13:00",
-     "show": "Nobster's Beats",
-     "dj": "The Nobster",
-     "auto": false
+     "show": "Auto DJ",
+     "dj": "Auto DJ",
+     "auto": true
     },
     {
      "dow": 5,
@@ -2547,7 +2371,7 @@
      "start": "12:00",
      "end": "14:00",
      "show": "Lunchtime",
-     "dj": "KG",
+     "dj": "Cherry Bomb",
      "auto": false
     },
     {
@@ -2591,7 +2415,7 @@
      "auto": true
     }
    ],
-   "updated": "2027-01-01T11:10:12Z"
+   "updated": "2027-01-02T10:27:27Z"
   },
   {
    "id": "rockin50s",
@@ -3348,7 +3172,7 @@
      "auto": false
     }
    ],
-   "updated": "2027-01-01T11:10:12Z"
+   "updated": "2027-01-02T10:27:28Z"
   },
   {
    "id": "doowop",
@@ -3739,6 +3563,30 @@
     },
     {
      "dow": 5,
+     "start": "01:00",
+     "end": "03:00",
+     "show": "The Rockin' Don Show",
+     "dj": "",
+     "auto": false
+    },
+    {
+     "dow": 5,
+     "start": "03:00",
+     "end": "06:00",
+     "show": "Evening Wind Down",
+     "dj": "",
+     "auto": false
+    },
+    {
+     "dow": 5,
+     "start": "06:00",
+     "end": "11:00",
+     "show": "DJ Jerry B (Backseat Memories)",
+     "dj": "",
+     "auto": false
+    },
+    {
+     "dow": 5,
      "start": "11:00",
      "end": "13:00",
      "show": "Morning wakeup",
@@ -3782,30 +3630,6 @@
      "start": "22:00",
      "end": "01:00",
      "show": "Ken Mitchell's Treasure Chest",
-     "dj": "",
-     "auto": false
-    },
-    {
-     "dow": 6,
-     "start": "01:00",
-     "end": "03:00",
-     "show": "Glen Fisher's Doo Wop Revival",
-     "dj": "",
-     "auto": false
-    },
-    {
-     "dow": 6,
-     "start": "03:00",
-     "end": "06:00",
-     "show": "Evening Wind Down",
-     "dj": "",
-     "auto": false
-    },
-    {
-     "dow": 6,
-     "start": "06:00",
-     "end": "10:00",
-     "show": "DJ Jerry B (Backseat Memories)",
      "dj": "",
      "auto": false
     },
@@ -3858,7 +3682,7 @@
      "auto": false
     }
    ],
-   "updated": "2027-01-01T11:10:13Z"
+   "updated": "2027-01-02T10:27:28Z"
   },
   {
    "id": "wwoz",
@@ -4407,7 +4231,7 @@
      "auto": false
     }
    ],
-   "updated": "2027-01-01T11:10:13Z"
+   "updated": "2027-01-02T10:27:28Z"
   },
   {
    "id": "zombiedog",
@@ -4476,7 +4300,7 @@
      "auto": false
     }
    ],
-   "updated": "2027-01-01T11:10:13Z"
+   "updated": "2027-01-02T10:27:28Z"
   },
   {
    "id": "rrb",
@@ -5251,7 +5075,7 @@
      "auto": false
     }
    ],
-   "updated": "2027-01-01T11:10:18Z"
+   "updated": "2027-01-02T10:27:34Z"
   }
  ]
 }
